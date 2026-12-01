@@ -1,0 +1,43 @@
+{"tag": "revert_start", "hr0_before": 25}
+{"tag": "revert_write", "wrote": 100, "response_type": "normal", "exc": null}
+{"tag": "revert_sample", "t": 14366.418, "hr0": 100}
+{"tag": "revert_sample", "t": 14366.926, "hr0": 25}
+{"tag": "revert_sample", "t": 14367.427, "hr0": 25}
+{"tag": "revert_sample", "t": 14367.932, "hr0": 25}
+{"tag": "revert_sample", "t": 14368.433, "hr0": 25}
+{"tag": "revert_sample", "t": 14368.936, "hr0": 25}
+{"tag": "revert_sample", "t": 14369.439, "hr0": 25}
+{"tag": "revert_sample", "t": 14369.943, "hr0": 25}
+{"tag": "revert_sample", "t": 14370.445, "hr0": 25}
+{"tag": "revert_sample", "t": 14370.953, "hr0": 25}
+{"tag": "revert_sample", "t": 14371.455, "hr0": 25}
+{"tag": "revert_sample", "t": 14371.958, "hr0": 25}
+{"tag": "revert_sample", "t": 14372.459, "hr0": 25}
+{"tag": "revert_sample", "t": 14372.963, "hr0": 25}
+{"tag": "revert_sample", "t": 14373.463, "hr0": 25}
+{"tag": "revert_sample", "t": 14373.967, "hr0": 25}
+{"tag": "revert_sample", "t": 14374.473, "hr0": 25}
+{"tag": "revert_sample", "t": 14374.977, "hr0": 25}
+{"tag": "revert_sample", "t": 14375.48, "hr0": 25}
+{"tag": "revert_sample", "t": 14375.988, "hr0": 25}
+{"tag": "revert_sample", "t": 14376.488, "hr0": 25}
+{"tag": "revert_sample", "t": 14376.996, "hr0": 25}
+{"tag": "revert_sample", "t": 14377.5, "hr0": 25}
+{"tag": "revert_sample", "t": 14378.004, "hr0": 25}
+{"tag": "revert_sample", "t": 14378.511, "hr0": 25}
+{"tag": "revert_sample", "t": 14379.016, "hr0": 25}
+{"tag": "revert_sample", "t": 14379.519, "hr0": 25}
+{"tag": "revert_sample", "t": 14380.019, "hr0": 25}
+{"tag": "revert_sample", "t": 14380.521, "hr0": 25}
+{"tag": "revert_sample", "t": 14381.021, "hr0": 25}
+{"tag": "revert_sample", "t": 14381.522, "hr0": 25}
+{"tag": "revert_sample", "t": 14382.023, "hr0": 25}
+{"tag": "revert_sample", "t": 14382.534, "hr0": 25}
+{"tag": "revert_sample", "t": 14383.035, "hr0": 25}
+{"tag": "revert_sample", "t": 14383.543, "hr0": 25}
+{"tag": "revert_sample", "t": 14384.049, "hr0": 25}
+{"tag": "revert_sample", "t": 14384.55, "hr0": 25}
+{"tag": "revert_sample", "t": 14385.06, "hr0": 25}
+{"tag": "revert_sample", "t": 14385.563, "hr0": 25}
+{"tag": "revert_sample", "t": 14386.067, "hr0": 25}
+{"tag": "revert_summary", "hr0_before": 25, "wrote": 100, "first_revert_s": 0.507}

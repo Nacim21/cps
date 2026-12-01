@@ -170,18 +170,7 @@ services:
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]
     restart: unless-stopped
-  attacker:
-    build:
-      context: .
-      dockerfile: attacker/Dockerfile
-    hostname: attacker
-    entrypoint: [sleep, infinity]
-    networks:
-      modbus-lab:
-        ipv4_address: 172.28.10.30
-    cap_drop: [ALL]
-    security_opt: ["no-new-privileges:true"]
-    restart: "no"
+
 networks:
   modbus-lab:
     internal: true

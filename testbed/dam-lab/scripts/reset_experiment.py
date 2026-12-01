@@ -21,7 +21,7 @@ from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[1]
 HMI = "http://127.0.0.1:8080/api/state"
-SERVICES = ("inlet", "device", "temperature-sensor", "downstream-sensor", "openplc", "openplc-inlet", "openplc-temp", "openplc-supervisor", "openplc-downstream", "hmi", "attacker")
+SERVICES = ("inlet", "device", "temperature-sensor", "downstream-sensor", "openplc", "openplc-inlet", "openplc-temp", "openplc-supervisor", "openplc-downstream", "hmi")
 
 
 def parse_args(argv=None):
@@ -30,7 +30,7 @@ def parse_args(argv=None):
     parser.add_argument("--method", choices=("baseline", "adaptive", "manual"),
                         default="manual", help="Experimental method label")
     parser.add_argument("--seed", type=int, default=None,
-                        help="Random seed used by the upcoming fuzzer (metadata only)")
+                        help="Optional experiment seed (metadata only)")
     parser.add_argument("--initial-level", type=float, default=65.0,
                         help="Requested initial reservoir percentage (0..100)")
     parser.add_argument("--timeout", type=float, default=55.0,
@@ -167,7 +167,7 @@ def main(argv=None):
     subprocess.run(["docker", "compose", "config", "--quiet"], cwd=ROOT,
                    env=environment, check=True)
 
-    # All eleven services must be newly created: this resets PLC counters, field
+    # All ten services must be newly created: this resets PLC counters, field
     # device memory, and HMI's cached UDP telemetry, not just reservoir physics.
     # `--no-build` prevents an expensive rebuild and keeps the software version
     # identical across repeated trials. Existing images must already exist.
@@ -198,7 +198,7 @@ def main(argv=None):
         "caveat": (
             "Containers and in-memory state were reset. The PLC and physical "
             "process continue running, so exact request timing and subsequent "
-            "states are not deterministic; record fuzzer results promptly."
+            "states are not deterministic; record experiment results promptly."
         ),
     }
     output = run_dir / "baseline.json"

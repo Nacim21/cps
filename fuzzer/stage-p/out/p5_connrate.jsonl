@@ -1,0 +1,7 @@
+{"tag": "connrate", "target_rate": 10.0, "n": 20, "dur_s": 2.005, "actual_rate": 9.98, "outcomes": {"complete": 20}}
+{"tag": "connrate", "target_rate": 50.0, "n": 100, "dur_s": 2.0, "actual_rate": 50.0, "outcomes": {"complete": 100}}
+{"tag": "connrate", "target_rate": 100.0, "n": 200, "dur_s": 2.001, "actual_rate": 99.95, "outcomes": {"complete": 200}}
+{"tag": "connrate", "target_rate": 250.0, "n": 500, "dur_s": 2.001, "actual_rate": 249.91, "outcomes": {"complete": 500}}
+{"tag": "connrate", "target_rate": 500.0, "n": 1000, "dur_s": 2.0, "actual_rate": 499.92, "outcomes": {"complete": 1000}}
+{"tag": "connrate", "target_rate": 1000.0, "n": 2000, "dur_s": 2.0, "actual_rate": 999.93, "outcomes": {"complete": 2000}}
+{"tag": "connrate", "target_rate": 2000.0, "n": 4000, "dur_s": 2.0, "actual_rate": 1999.86, "outcomes": {"complete": 4000}}

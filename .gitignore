@@ -3,7 +3,9 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .env
-captures/*.pcap*
+.DS_Store
 
-# Generated experiment data
-captures/experiments/
+# Testbed output
+testbed/dam-lab/captures/*.pcap*
+testbed/dam-lab/captures/experiments/
+!legacy/dam-demo/captures/modbus.pcap
