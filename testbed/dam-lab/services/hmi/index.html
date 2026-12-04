@@ -4,33 +4,294 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>HydroControl | Dam Simulation</title>
+
   <style>
-    :root{color-scheme:dark;--bg:#0b1220;--panel:#111d2e;--card:#17263b;--edge:#283953;--text:#eef6ff;--muted:#91a5bc;--aqua:#48d5c9;--blue:#5f9cfb;--amber:#f5bc64;--red:#f57581}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 5% 0%,#16344a 0%,transparent 35%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
-    .app{max-width:1230px;margin:0 auto;padding:28px 22px 48px}
-    header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:25px;border-bottom:1px solid var(--edge)}
-    .brand{display:flex;gap:13px;align-items:center}.brandmark{width:42px;height:42px;border-radius:14px;background:#143d4b;display:grid;place-items:center;font-size:24px;color:var(--aqua)}
-    h1{font-size:22px;letter-spacing:-.5px;margin:0}.overline{text-transform:uppercase;letter-spacing:2px;font-weight:700;font-size:10px;color:var(--aqua)}.sub{color:var(--muted);font-size:12px;margin-top:2px}
-    .status{display:flex;align-items:center;gap:9px;border:1px solid var(--edge);border-radius:999px;padding:8px 12px;background:#132033;font-size:12px;color:var(--muted)}.dot{width:8px;height:8px;background:var(--aqua);border-radius:50%;box-shadow:0 0 10px #48d5c966}.dot.off{background:var(--red);box-shadow:none}
-    .intro{display:flex;justify-content:space-between;align-items:end;margin:26px 0 19px;gap:10px;flex-wrap:wrap}.intro h2{font-size:24px;margin:0;letter-spacing:-.6px}.intro p{margin:4px 0 0;color:var(--muted);font-size:13px}
-    .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:15px}.panel{background:linear-gradient(160deg,var(--panel),#101a29);border:1px solid var(--edge);border-radius:16px;padding:20px;min-width:0}.panel h3{font-size:14px;margin:0 0 15px;color:#d9e8f6}.eyebrow{font-size:11px;text-transform:uppercase;color:var(--muted);letter-spacing:1px}
-    .value{font-size:42px;letter-spacing:-2px;font-weight:750;line-height:1.2;margin:7px 0 5px}.unit{font-size:17px;color:var(--muted);letter-spacing:0}.big{font-size:33px;line-height:1.35;font-weight:700}.cyan{color:var(--aqua)}.blue{color:#94bfff}.muted{color:var(--muted)}
-    .track{height:10px;border-radius:10px;background:#26384b;overflow:hidden;margin:18px 0 10px}.fill{height:100%;width:0%;background:linear-gradient(90deg,#4090f6,#48d5c9);transition:width .7s}.fill.amber{background:linear-gradient(90deg,#d58c37,#f5bc64)}
-    .row{display:flex;align-items:center;justify-content:space-between;gap:10px}.small{font-size:12px}.divider{height:1px;background:var(--edge);margin:17px 0}.bad{color:var(--red)}.good{color:var(--aqua)}
-    .wide{grid-column:span 2}.trend{height:140px;width:100%;background:#101e31;border-radius:10px;margin-top:14px;display:block;border:1px solid #263a50}.legend{display:flex;gap:18px;color:var(--muted);font-size:11px;margin-top:11px}
-    .metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.metric{padding:12px;border:1px solid var(--edge);border-radius:11px;background:#122037}.metric strong{display:block;font-size:23px;margin:5px 0 0}.tag{border-radius:999px;background:#183e3c;color:var(--aqua);padding:2px 9px;font-size:11px}.tag.warn{background:#432c27;color:var(--amber)}
-    .foot{margin-top:16px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-    @media(max-width:940px){.grid{grid-template-columns:1fr 1fr}.panel:first-child{grid-column:span 2}}@media(max-width:620px){header{align-items:start;flex-direction:column}.grid{grid-template-columns:1fr}.panel:first-child,.wide{grid-column:auto}.metric-grid{grid-template-columns:1fr 1fr}.app{padding:18px 13px}.value{font-size:35px}}
+    :root {
+      color-scheme: light;
+      --bg: #e9ecef;
+      --panel: #ffffff;
+      --edge: #b8bec5;
+      --text: #20252b;
+      --muted: #59636d;
+      --aqua: #246e43;
+      --blue: #245d92;
+      --amber: #91651d;
+      --red: #b42318;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 13px/1.4 Arial, sans-serif;
+    }
+
+    .app {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 12px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--edge);
+      padding: 0 0 8px;
+      gap: 12px;
+    }
+
+    .brandmark, .overline { display: none; }
+    h1 { font-size: 21px; margin: 0; }
+    .sub { font-size: 12px; color: var(--muted); }
+
+    .status {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: white;
+      border: 1px solid var(--edge);
+      padding: 6px 10px;
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--aqua);
+    }
+
+    .dot.off { background: var(--red); }
+
+    .intro {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 10px 0;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .intro h2 { font-size: 16px; margin: 0; }
+    .intro p { display: none; }
+
+    .toolbar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 8px;
+      background: #dce0e4;
+      border: 1px solid var(--edge);
+      margin: 8px 0;
+    }
+
+    button {
+      font: inherit;
+      font-weight: bold;
+      padding: 7px 14px;
+      background: #ffffff;
+      border: 1px solid #777f87;
+      border-radius: 2px;
+      cursor: pointer;
+    }
+
+    button:hover { background: #edf0f3; }
+
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    #reset-status {
+      font-weight: bold;
+      font-size: 12px;
+    }
+
+    #reset-status.running { color: #805900; }
+    #reset-status.success { color: var(--aqua); }
+    #reset-status.error { color: var(--red); }
+
+    .resetting .grid {
+      opacity: 0.6;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: start;
+      gap: 8px;
+    }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--edge);
+      border-radius: 2px;
+      padding: 10px;
+      min-width: 0;
+    }
+
+    .panel h3 {
+      font-size: 13px;
+      margin: 0 0 8px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid var(--edge);
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .value {
+      font-size: 30px;
+      line-height: 1.2;
+      font-weight: bold;
+      margin: 4px 0;
+    }
+
+    .big {
+      font-size: 27px;
+      line-height: 1.3;
+      font-weight: bold;
+    }
+
+    .unit { font-size: 15px; }
+    .cyan, .good { color: var(--aqua); }
+    .blue { color: var(--blue); }
+    .muted { color: var(--muted); }
+    .bad { color: var(--red); }
+    .small { font-size: 12px; }
+
+    p { margin: 5px 0; }
+
+    .track {
+      height: 7px;
+      background: #e0e4e8;
+      border: 1px solid #c8cdd2;
+      margin: 7px 0;
+      overflow: hidden;
+    }
+
+    .fill {
+      height: 100%;
+      width: 0%;
+      background: var(--blue);
+    }
+
+    .fill.amber { background: var(--amber); }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin: 3px 0;
+    }
+
+    .divider {
+      height: 1px;
+      background: #dce0e4;
+      margin: 7px 0;
+    }
+
+    .wide { grid-column: span 2; }
+
+    .trend {
+      height: 65px;
+      width: 100%;
+      background: #f5f6f7;
+      border: 1px solid var(--edge);
+      display: block;
+      margin-top: 7px;
+    }
+
+    .trend path { stroke: #cbd1d6; }
+    .trend polyline { stroke: #246e43; }
+
+    .legend {
+      display: flex;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 10px;
+      margin-top: 4px;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+    }
+
+    .metric {
+      padding: 7px;
+      background: #f3f4f5;
+      border: 1px solid #ccd1d6;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 17px;
+      margin-top: 3px;
+    }
+
+    .tag {
+      color: var(--aqua);
+      background: #e5f1e8;
+      border: 1px solid #b4cdbb;
+      font-size: 10px;
+      padding: 2px 6px;
+    }
+
+    .tag.warn {
+      color: var(--red);
+      background: #fae8e8;
+      border-color: #e0b5b5;
+    }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--muted);
+      margin-top: 8px;
+      font-size: 11px;
+    }
+
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 600px) {
+      .grid { grid-template-columns: 1fr; }
+      .wide { grid-column: auto; }
+      .metric-grid { grid-template-columns: repeat(2, 1fr); }
+      header { flex-wrap: wrap; }
+    }
   </style>
+
 </head>
 <body>
 <div class="app">
-  <header><div class="brand"><div class="brandmark">≈</div><div><div class="overline">Cyber-Physical Systems Lab</div><h1>HydroControl <span class="muted">/ HMI</span></h1><div class="sub">OpenPLC v3 + Modbus TCP • Read-only monitoring</div></div></div><div class="status"><span id="overall-dot" class="dot off"></span><span id="overall">Connecting to lab…</span></div></header>
+  <header><div class="brand"><div class="brandmark">≈</div><div><div class="overline">Cyber-Physical Systems Lab</div><h1>Dam Control System</h1><div class="sub">OpenPLC v3 + Modbus TCP • Simulation monitoring and reset</div></div></div><div class="status"><span id="overall-dot" class="dot off"></span><span id="overall">Connecting to lab…</span></div></header>
   <div class="intro"><div><h2>Dam operations overview</h2><p>Live reservoir, inlet, and temperature field-device telemetry</p></div><div class="small muted">Refreshed every 1.5 seconds · <span id="stamp">No data yet</span></div></div>
-  <main class="grid">
+
+  <div class="toolbar">
+    <button id="reset-button" type="button" disabled>
+      Reset Environment
+    </button>
+    <span id="reset-status" role="status" aria-live="polite">
+      Checking reset service...
+    </span>
+  </div>
+<main class="grid">
     <section class="panel"><div class="row"><h3>Reservoir water level</h3><span id="reservoir-online" class="tag warn">OFFLINE</span></div><div class="value"><span id="level">--</span><span class="unit"> %</span></div><p class="muted small">Reported by Modbus reservoir sensor</p><div class="track"><div id="level-fill" class="fill"></div></div><div class="row small muted"><span>0% • Empty</span><span>70% • High threshold</span><span>100% • Full</span></div><svg class="trend" viewBox="0 0 560 140" preserveAspectRatio="none" role="img" aria-label="Water level history"><path d="M0 35H560M0 70H560M0 105H560" fill="none" stroke="#283e53" stroke-width="1"/><polyline id="trend" points="" fill="none" stroke="#48d5c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg><div class="legend"><span style="color:var(--aqua)">●</span> Water level over the last 60 samples</div></section>
-    <section class="panel"><h3>Spillway gate</h3><div class="eyebrow">Actual position</div><div class="big blue"><span id="gate">--</span>%</div><div class="track"><div id="gate-fill" class="fill"></div></div><div class="divider"></div><div class="row small"><span class="muted">Requested by PLC</span><strong><span id="gate-desired">--</span>%</strong></div><div class="row small" style="margin-top:10px"><span class="muted">Gate mismatch</span><strong id="gate-mismatch">--</strong></div></section>
-    <section class="panel"><h3>Inlet valve • Device 2</h3><div class="eyebrow">Actual valve opening</div><div class="big cyan"><span id="inlet">--</span>%</div><div class="track"><div id="inlet-fill" class="fill amber"></div></div><div class="divider"></div><div class="row small"><span class="muted">Requested by PLC</span><strong><span id="inlet-desired">--</span>%</strong></div><div class="row small" style="margin-top:10px"><span class="muted">Inflow rate</span><strong><span id="flow">--</span> %/s</strong></div></section>
+    <section class="panel"><h3>PLC 1: Spillway gate</h3><div class="eyebrow">Actual position</div><div class="big blue"><span id="gate">--</span>%</div><div class="track"><div id="gate-fill" class="fill"></div></div><div class="divider"></div><div class="row small"><span class="muted">Requested by PLC</span><strong><span id="gate-desired">--</span>%</strong></div><div class="row small" style="margin-top:10px"><span class="muted">Gate mismatch</span><strong id="gate-mismatch">--</strong></div></section>
+    <section class="panel"><h3>PLC 2: Inlet valve</h3><div class="eyebrow">Actual valve opening</div><div class="big cyan"><span id="inlet">--</span>%</div><div class="track"><div id="inlet-fill" class="fill amber"></div></div><div class="divider"></div><div class="row small"><span class="muted">Requested by PLC</span><strong><span id="inlet-desired">--</span>%</strong></div><div class="row small" style="margin-top:10px"><span class="muted">Inflow rate</span><strong><span id="flow">--</span> %/s</strong></div></section>
     <section class="panel"><h3>Temperature controller • PLC 3</h3>
       <div class="eyebrow">Simulated water temperature</div><div class="big cyan"><span id="temperature-value">--</span> °C</div>
       <div class="divider"></div><div class="row small"><span>Sensor status</span><strong id="temperature-online">Unknown</strong></div>
@@ -50,7 +311,7 @@
       <div class="row small"><span>PLC 1 peer freshness</span><strong id="downstream-peer">--</strong></div>
       <p class="muted small">Educational estimate only. Monitoring-only, no gate control.</p></section>
     <section class="panel wide"><div class="row"><h3>OpenPLC controllers (spillway + inlet + temperature + supervisor + downstream)</h3><span class="small muted" id="plc-age">Awaiting telemetry</span></div><div class="metric-grid"><div class="metric"><div class="eyebrow">Scan counter</div><strong id="cycles">--</strong></div><div class="metric"><div class="eyebrow">High water alarm</div><strong id="alarm">--</strong></div><div class="metric"><div class="eyebrow">Gate mismatches</div><strong id="gate-count">--</strong></div><div class="metric"><div class="eyebrow">Inlet mismatches</div><strong id="inlet-count">--</strong></div><div class="metric"><div class="eyebrow">Current inlet mismatch</div><strong id="inlet-mismatch">--</strong></div><div class="metric"><div class="eyebrow">PLC status</div><strong id="plc-status">--</strong></div></div></section>
-    <section class="panel"><h3>System health</h3><div class="row small"><span>Reservoir Modbus</span><strong id="dev-health">Unknown</strong></div><div class="divider"></div><div class="row small"><span>Inlet Modbus</span><strong id="inlet-health">Unknown</strong></div><div class="divider"></div><div class="row small"><span>PLC telemetry</span><strong id="plc-health">Unknown</strong></div><div class="divider"></div><p class="muted small">This HMI is monitoring-only. All actuator commands originate from the isolated lab and its PLC control logic.</p></section>
+    <section class="panel"><h3>System health</h3><div class="row small"><span>Reservoir Modbus</span><strong id="dev-health">Unknown</strong></div><div class="divider"></div><div class="row small"><span>Inlet Modbus</span><strong id="inlet-health">Unknown</strong></div><div class="divider"></div><div class="row small"><span>PLC telemetry</span><strong id="plc-health">Unknown</strong></div><div class="divider"></div><p class="muted small">Monitoring and lab reset only. Actuator commands originate from PLC control logic.</p></section>
   </main><div class="foot"><span>Educational testbed • No industrial equipment attached</span><span>Port 8080 • Localhost only</span></div>
 </div>
 <script>
@@ -90,5 +351,111 @@ async function update(){
   }catch(error){set('overall','Cannot reach HMI API');byId('overall-dot').className='dot off'}
 }
 update();setInterval(update,1500);
+</script>
+
+<script>
+const resetURL = 'http://127.0.0.1:8081/api/reset';
+const resetButton = document.getElementById('reset-button');
+const resetStatus = document.getElementById('reset-status');
+
+let resetState = 'unknown';
+let resetRequest = false;
+
+function displayReset(data) {
+  const previous = resetState;
+  resetState = data.status;
+
+  resetButton.disabled =
+    !['idle', 'success', 'error'].includes(resetState);
+
+  resetStatus.className = resetState;
+  resetStatus.textContent = data.message;
+
+  document.body.classList.toggle(
+    'resetting', resetState === 'running'
+  );
+
+  if (resetState === 'running') {
+    resetButton.textContent = 'Resetting...';
+    resetStatus.textContent =
+      'Reset in progress. PLC readings may be stale.';
+  } else {
+    resetButton.textContent = 'Reset Environment';
+  }
+
+  if (
+    resetState === 'success' &&
+    previous !== 'success'
+  ) {
+    history.length = 0;
+    document.getElementById('trend')
+      .setAttribute('points', '');
+  }
+}
+
+async function checkResetStatus() {
+  if (resetRequest) return;
+
+  resetRequest = true;
+
+  try {
+    const response = await fetch(resetURL + '/status', {
+      cache: 'no-store'
+    });
+
+    if (!response.ok) {
+      throw new Error('Reset service unavailable');
+    }
+
+    displayReset(await response.json());
+
+  } catch (error) {
+    resetButton.disabled = true;
+    resetStatus.className = 'error';
+    resetStatus.textContent =
+      'Reset service unavailable. Check host terminal.';
+  } finally {
+    resetRequest = false;
+  }
+}
+
+resetButton.addEventListener('click', async () => {
+  if (resetRequest || resetState === 'running') return;
+
+  const confirmed = window.confirm(
+    'Stop any active fuzzing experiment first. ' +
+    'Reset all five PLCs and simulated field devices? ' +
+    'Saved captures will be preserved.'
+  );
+
+  if (!confirmed) return;
+
+  resetRequest = true;
+  resetButton.disabled = true;
+
+  try {
+    const response = await fetch(resetURL, {
+      method: 'POST',
+      headers: { 'X-Lab-Reset': '1' }
+    });
+
+    if (!response.ok) {
+      throw new Error('Reset request failed');
+    }
+
+    displayReset(await response.json());
+
+  } catch (error) {
+    resetStatus.className = 'error';
+    resetStatus.textContent =
+      'Unable to confirm reset request. Checking status...';
+  } finally {
+    resetRequest = false;
+    checkResetStatus();
+  }
+});
+
+checkResetStatus();
+setInterval(checkResetStatus, 2000);
 </script>
 </body></html>
