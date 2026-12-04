@@ -68,3 +68,51 @@ The reset recreates the ten testbed services and records a baseline under `captu
 Internal telemetry, HMI, ST harnesses, and reset checks are testbed maintenance tools. Their internal observations must not guide the strictly black-box fuzzer. The synthetic physics is educational rather than calibrated dam engineering.
 
 See [architecture](docs/architecture.md), [field-device register map](docs/register-map.md), and [PLC deployment](plc/README.md). Superseded attack demonstrations and their historical evidence are in `../../legacy/dam-demo/`; none is required to build or test this environment. Historical verification records do not establish current runtime validation.
+
+## HMI Dashboard and Environment Reset
+
+The HMI provides a compact industrial monitoring interface
+for the five-PLC dam simulation. The dashboard displays
+reservoir levels, spillway gate positions, inlet valve
+positions, temperature, supervisory decisions, downstream
+flow, alarms, and PLC diagnostic information.
+
+### Enable the HMI reset button
+
+Start the simulation environment:
+
+    docker compose up --build -d
+
+In a separate host terminal, run:
+
+    python3 scripts/hmi_reset_server.py
+
+Open the HMI at:
+
+    http://localhost:8080
+
+The Reset Environment button allows the operator to restore
+the simulation to a verified healthy baseline between
+fuzzing experiments.
+
+Stop any active fuzzing experiment before initiating a reset.
+
+The reset service:
+
+- Executes the existing reset_experiment.py script.
+- Recreates all ten simulation containers.
+- Restores the default reservoir initialization.
+- Resets PLC runtime and simulated field-device state.
+- Verifies a healthy five-PLC baseline.
+- Preserves previously saved experimental captures.
+- Prevents concurrent reset requests through the service.
+- Reports reset progress and completion through the HMI.
+
+The reset service runs on localhost port 8081 and does not
+require mounting the Docker socket inside the HMI container.
+The service must remain running on the Docker host, and the
+browser must be on that same host, to enable the reset button.
+
+The dashboard remains available for monitoring when the
+reset service is not running. Reset functionality is intended
+only for the isolated educational simulation environment.
