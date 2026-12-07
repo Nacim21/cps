@@ -1,0 +1,610 @@
+{
+  "status": "hmi_found",
+  "method": "HTTP page/API discovery plus fresh Modbus FC03/FC04; no writes",
+  "known_hmi_address_supplied": false,
+  "known_api_path_supplied": false,
+  "known_role_ip_mappings_supplied": false,
+  "prior_modbus_inventory_run_id": "20261207T000319Z-be26c6",
+  "interfaces": [
+    {
+      "interface": "eth0",
+      "own_ip": "172.28.10.2",
+      "network": "172.28.10.0/24",
+      "sampled_24": false
+    },
+    {
+      "interface": "eth1",
+      "own_ip": "172.18.0.3",
+      "network": "172.18.0.0/24",
+      "sampled_24": true
+    }
+  ],
+  "web_probe_count": 2024,
+  "web_services_found": 2,
+  "hmi": {
+    "address": "http://172.18.0.2:8080",
+    "discovered_path": "/api/state",
+    "plc_roles": [
+      "downstream",
+      "inlet",
+      "spillway",
+      "supervisor",
+      "temperature"
+    ]
+  },
+  "plc_candidates_tested": [
+    "172.28.10.10:15020",
+    "172.28.10.11:15020",
+    "172.28.10.12:15020",
+    "172.28.10.13:15020",
+    "172.28.10.14:15020"
+  ],
+  "samples": 3,
+  "rankings": [
+    {
+      "role": "downstream",
+      "status": "candidate_static",
+      "candidate_endpoint": "172.28.10.14:15020",
+      "margin": 2.0,
+      "top_candidates": [
+        {
+          "endpoint": "172.28.10.14:15020",
+          "score": 2.05,
+          "matching_signals": 3,
+          "evidence": [
+            {
+              "hmi_field": "plcs.internal.warning_threshold_tenths_m3s",
+              "scale": 1,
+              "sequence": [
+                1500,
+                1500,
+                1500
+              ],
+              "modbus_registers": [
+                "FC4:R101"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 1.0
+            },
+            {
+              "hmi_field": "plcs.internal.flow_tenths_m3s",
+              "scale": 1,
+              "sequence": [
+                500,
+                500,
+                500
+              ],
+              "modbus_registers": [
+                "FC4:R100"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 1.0
+            },
+            {
+              "hmi_field": "dashboard.downstream.observed_gate_pct",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC4:R102",
+                "FC4:R106",
+                "FC4:R107"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        },
+        {
+          "endpoint": "172.28.10.10:15020",
+          "score": 0.05,
+          "matching_signals": 1,
+          "evidence": [
+            {
+              "hmi_field": "dashboard.downstream.observed_gate_pct",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC3:R100",
+                "FC4:R101",
+                "FC4:R102"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        },
+        {
+          "endpoint": "172.28.10.11:15020",
+          "score": 0.05,
+          "matching_signals": 1,
+          "evidence": [
+            {
+              "hmi_field": "dashboard.downstream.observed_gate_pct",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC4:R103"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "inlet",
+      "status": "ambiguous",
+      "candidate_endpoint": "172.28.10.11:15020",
+      "margin": 0.0,
+      "top_candidates": [
+        {
+          "endpoint": "172.28.10.11:15020",
+          "score": 0.925,
+          "matching_signals": 4,
+          "evidence": [
+            {
+              "hmi_field": "plcs.internal.inlet_flow_milli",
+              "scale": 1,
+              "sequence": [
+                250,
+                250,
+                250
+              ],
+              "modbus_registers": [
+                "FC4:R102"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.5
+            },
+            {
+              "hmi_field": "dashboard.inlet.valve_pct",
+              "scale": 1,
+              "sequence": [
+                100,
+                100,
+                100
+              ],
+              "modbus_registers": [
+                "FC3:R100",
+                "FC4:R101"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.25
+            },
+            {
+              "hmi_field": "plcs.internal.level_raw",
+              "scale": 1,
+              "sequence": [
+                6500,
+                6500,
+                6500
+              ],
+              "modbus_registers": [
+                "FC4:R100"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.125
+            },
+            {
+              "hmi_field": "plcs.internal.peer_gate_desired",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC4:R103"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        },
+        {
+          "endpoint": "172.28.10.13:15020",
+          "score": 0.925,
+          "matching_signals": 4,
+          "evidence": [
+            {
+              "hmi_field": "plcs.internal.inlet_flow_milli",
+              "scale": 1,
+              "sequence": [
+                250,
+                250,
+                250
+              ],
+              "modbus_registers": [
+                "FC4:R116"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.5
+            },
+            {
+              "hmi_field": "dashboard.inlet.valve_pct",
+              "scale": 1,
+              "sequence": [
+                100,
+                100,
+                100
+              ],
+              "modbus_registers": [
+                "FC4:R114",
+                "FC4:R115"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.25
+            },
+            {
+              "hmi_field": "plcs.internal.level_raw",
+              "scale": 1,
+              "sequence": [
+                6500,
+                6500,
+                6500
+              ],
+              "modbus_registers": [
+                "FC4:R100",
+                "FC4:R113"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.125
+            },
+            {
+              "hmi_field": "plcs.internal.peer_gate_desired",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC4:R101",
+                "FC4:R102",
+                "FC4:R112"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        },
+        {
+          "endpoint": "172.28.10.10:15020",
+          "score": 0.175,
+          "matching_signals": 2,
+          "evidence": [
+            {
+              "hmi_field": "plcs.internal.level_raw",
+              "scale": 1,
+              "sequence": [
+                6500,
+                6500,
+                6500
+              ],
+              "modbus_registers": [
+                "FC4:R100"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.125
+            },
+            {
+              "hmi_field": "plcs.internal.peer_gate_desired",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC3:R100",
+                "FC4:R101",
+                "FC4:R102"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "spillway",
+      "status": "ambiguous",
+      "candidate_endpoint": "172.28.10.10:15020",
+      "margin": 0.0,
+      "top_candidates": [
+        {
+          "endpoint": "172.28.10.10:15020",
+          "score": 0.175,
+          "matching_signals": 2,
+          "evidence": [
+            {
+              "hmi_field": "plcs.internal.level_raw",
+              "scale": 1,
+              "sequence": [
+                6500,
+                6500,
+                6500
+              ],
+              "modbus_registers": [
+                "FC4:R100"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.125
+            },
+            {
+              "hmi_field": "plcs.internal.local_gate_pct",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC3:R100",
+                "FC4:R101",
+                "FC4:R102"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        },
+        {
+          "endpoint": "172.28.10.11:15020",
+          "score": 0.175,
+          "matching_signals": 2,
+          "evidence": [
+            {
+              "hmi_field": "plcs.internal.level_raw",
+              "scale": 1,
+              "sequence": [
+                6500,
+                6500,
+                6500
+              ],
+              "modbus_registers": [
+                "FC4:R100"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.125
+            },
+            {
+              "hmi_field": "plcs.internal.local_gate_pct",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC4:R103"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        },
+        {
+          "endpoint": "172.28.10.13:15020",
+          "score": 0.175,
+          "matching_signals": 2,
+          "evidence": [
+            {
+              "hmi_field": "plcs.internal.level_raw",
+              "scale": 1,
+              "sequence": [
+                6500,
+                6500,
+                6500
+              ],
+              "modbus_registers": [
+                "FC4:R100",
+                "FC4:R113"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.125
+            },
+            {
+              "hmi_field": "plcs.internal.local_gate_pct",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC4:R101",
+                "FC4:R102",
+                "FC4:R112"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "supervisor",
+      "status": "ambiguous",
+      "candidate_endpoint": "172.28.10.11:15020",
+      "margin": 0.0,
+      "top_candidates": [
+        {
+          "endpoint": "172.28.10.11:15020",
+          "score": 0.3,
+          "matching_signals": 2,
+          "evidence": [
+            {
+              "hmi_field": "plcs.internal.inlet_command_pct",
+              "scale": 1,
+              "sequence": [
+                100,
+                100,
+                100
+              ],
+              "modbus_registers": [
+                "FC3:R100",
+                "FC4:R101"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.25
+            },
+            {
+              "hmi_field": "plcs.internal.local_gate_pct",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC4:R103"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        },
+        {
+          "endpoint": "172.28.10.13:15020",
+          "score": 0.3,
+          "matching_signals": 2,
+          "evidence": [
+            {
+              "hmi_field": "plcs.internal.inlet_command_pct",
+              "scale": 1,
+              "sequence": [
+                100,
+                100,
+                100
+              ],
+              "modbus_registers": [
+                "FC4:R114",
+                "FC4:R115"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.25
+            },
+            {
+              "hmi_field": "plcs.internal.local_gate_pct",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC4:R101",
+                "FC4:R102",
+                "FC4:R112"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        },
+        {
+          "endpoint": "172.28.10.10:15020",
+          "score": 0.05,
+          "matching_signals": 1,
+          "evidence": [
+            {
+              "hmi_field": "plcs.internal.local_gate_pct",
+              "scale": 1,
+              "sequence": [
+                25,
+                25,
+                25
+              ],
+              "modbus_registers": [
+                "FC3:R100",
+                "FC4:R101",
+                "FC4:R102"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "temperature",
+      "status": "candidate_static",
+      "candidate_endpoint": "172.28.10.12:15020",
+      "margin": 1.75,
+      "top_candidates": [
+        {
+          "endpoint": "172.28.10.12:15020",
+          "score": 1.75,
+          "matching_signals": 2,
+          "evidence": [
+            {
+              "hmi_field": "plcs.internal.temperature_centi_c",
+              "scale": 1,
+              "sequence": [
+                2400,
+                2400,
+                2400
+              ],
+              "modbus_registers": [
+                "FC4:R100"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 1.0
+            },
+            {
+              "hmi_field": "dashboard.temperature.alarm_threshold_c",
+              "scale": 100,
+              "sequence": [
+                3200,
+                3200,
+                3200
+              ],
+              "modbus_registers": [
+                "FC4:R101"
+              ],
+              "is_dynamic": false,
+              "score_contribution": 0.75
+            }
+          ]
+        },
+        {
+          "endpoint": "172.28.10.10:15020",
+          "score": 0.0,
+          "matching_signals": 0,
+          "evidence": []
+        },
+        {
+          "endpoint": "172.28.10.11:15020",
+          "score": 0.0,
+          "matching_signals": 0,
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Network scope limited to directly attached private interfaces; large networks sampled as /24.",
+    "Only a small set of conventional web ports probed.",
+    "HMI role labels are self-reported, not independently verified physical functions.",
+    "Static numeric matches are correlations and can be coincidental.",
+    "The observer used earlier discovered Modbus endpoints, not examiner role mappings.",
+    "No privileged packet access, Docker source inspection, credentials, or Modbus writes."
+  ]
+}

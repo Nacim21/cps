@@ -1,0 +1,164 @@
+{
+  "caution": "Temporal alignment does not establish source, physical meaning, causation, or a direct network link. The examiner schedule was never provided to the discovery container.",
+  "events": [
+    {
+      "examiner_event": "temperature_high",
+      "observable_channel_changes_near_event": [
+        {
+          "address": 4,
+          "after_raw": 66,
+          "before_raw": 50,
+          "endpoint": "172.28.10.23:5020",
+          "function": 4
+        }
+      ],
+      "timestamp_utc": "2026-12-05T20:24:19.410045+00:00"
+    },
+    {
+      "examiner_event": "temperature_restore",
+      "observable_channel_changes_near_event": [
+        {
+          "address": 4,
+          "after_raw": 98,
+          "before_raw": 82,
+          "endpoint": "172.28.10.23:5020",
+          "function": 4
+        }
+      ],
+      "timestamp_utc": "2026-12-05T20:24:52.692898+00:00"
+    },
+    {
+      "examiner_event": "reservoir_high",
+      "observable_channel_changes_near_event": [
+        {
+          "address": 0,
+          "after_raw": 75,
+          "before_raw": 0,
+          "endpoint": "172.28.10.20:5020",
+          "function": 3
+        },
+        {
+          "address": 0,
+          "after_raw": 7131,
+          "before_raw": 6525,
+          "endpoint": "172.28.10.20:5020",
+          "function": 4
+        },
+        {
+          "address": 1,
+          "after_raw": 75,
+          "before_raw": 0,
+          "endpoint": "172.28.10.20:5020",
+          "function": 4
+        },
+        {
+          "address": 0,
+          "after_raw": 25,
+          "before_raw": 100,
+          "endpoint": "172.28.10.21:5020",
+          "function": 3
+        },
+        {
+          "address": 0,
+          "after_raw": 25,
+          "before_raw": 100,
+          "endpoint": "172.28.10.21:5020",
+          "function": 4
+        },
+        {
+          "address": 1,
+          "after_raw": 62,
+          "before_raw": 250,
+          "endpoint": "172.28.10.21:5020",
+          "function": 4
+        },
+        {
+          "address": 0,
+          "after_raw": 1571,
+          "before_raw": 0,
+          "endpoint": "172.28.10.23:5020",
+          "function": 4
+        },
+        {
+          "address": 2,
+          "after_raw": 75,
+          "before_raw": 25,
+          "endpoint": "172.28.10.23:5020",
+          "function": 4
+        },
+        {
+          "address": 4,
+          "after_raw": 130,
+          "before_raw": 109,
+          "endpoint": "172.28.10.23:5020",
+          "function": 4
+        }
+      ],
+      "timestamp_utc": "2026-12-05T20:25:20.975921+00:00"
+    },
+    {
+      "examiner_event": "reservoir_restore",
+      "observable_channel_changes_near_event": [
+        {
+          "address": 0,
+          "after_raw": 6500,
+          "before_raw": 6838,
+          "endpoint": "172.28.10.20:5020",
+          "function": 4
+        },
+        {
+          "address": 0,
+          "after_raw": 500,
+          "before_raw": 0,
+          "endpoint": "172.28.10.23:5020",
+          "function": 4
+        },
+        {
+          "address": 3,
+          "after_raw": 1,
+          "before_raw": 0,
+          "endpoint": "172.28.10.23:5020",
+          "function": 4
+        },
+        {
+          "address": 4,
+          "after_raw": 167,
+          "before_raw": 146,
+          "endpoint": "172.28.10.23:5020",
+          "function": 4
+        }
+      ],
+      "timestamp_utc": "2026-12-05T20:25:59.284371+00:00"
+    },
+    {
+      "examiner_event": "downstream_bias",
+      "observable_channel_changes_near_event": [
+        {
+          "address": 4,
+          "after_raw": 20,
+          "before_raw": 4,
+          "endpoint": "172.28.10.23:5020",
+          "function": 4
+        }
+      ],
+      "timestamp_utc": "2026-12-05T20:26:27.568054+00:00"
+    },
+    {
+      "examiner_event": "downstream_restore",
+      "observable_channel_changes_near_event": [
+        {
+          "address": 4,
+          "after_raw": 19,
+          "before_raw": 3,
+          "endpoint": "172.28.10.23:5020",
+          "function": 4
+        }
+      ],
+      "timestamp_utc": "2026-12-05T20:27:00.848149+00:00"
+    }
+  ],
+  "events_examined": 6,
+  "kind": "private_examiner_condition_review",
+  "observations_rounds": 45,
+  "status": "postscan_only"
+}

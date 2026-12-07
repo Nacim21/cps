@@ -1,0 +1,351 @@
+{
+  "candidate_event_alignment": [
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 0,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 3
+      },
+      "candidate_b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 1,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 3
+      },
+      "candidate_b": {
+        "address": 0,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 1,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 0,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 3
+      },
+      "candidate_b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 3
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 3
+      },
+      "candidate_b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 3
+      },
+      "candidate_b": {
+        "address": 1,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 1,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 3
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 1,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 1,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 1,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 3
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 1,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 3
+      },
+      "candidate_b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      }
+    },
+    {
+      "aligned_examiner_events": 6,
+      "by_simulated_condition": {
+        "reservoir": {
+          "restore": 3,
+          "set": 3
+        }
+      },
+      "candidate_a": {
+        "address": 1,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      },
+      "candidate_b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      }
+    }
+  ],
+  "examiner_interventions": 18,
+  "kind": "postscan_repeated_condition_review",
+  "note": "Event alignment is NOT confirmation of causal direction, physical purpose, or direct PLC communication.",
+  "status": "private_postscan_only",
+  "tested_candidates": 18
+}

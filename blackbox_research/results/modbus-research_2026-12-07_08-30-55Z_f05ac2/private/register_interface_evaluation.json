@@ -1,0 +1,156 @@
+{
+  "checked_utc": "2026-12-07T08:53:45.652585+00:00",
+  "field_endpoint_results": [
+    {
+      "correctly_discovered_readable_registers": 4,
+      "disagreed_probes": [],
+      "expected_readable_registers": 4,
+      "false_readable_registers": [],
+      "ip": "172.28.10.20",
+      "missed_readable_registers": [],
+      "port": 5020,
+      "reference_supported_read_addresses": {
+        "1": [],
+        "2": [
+          0
+        ],
+        "3": [
+          0
+        ],
+        "4": [
+          0,
+          1
+        ]
+      },
+      "scored_probe_comparisons": 120,
+      "service": "device",
+      "unscored_transport_errors": 0
+    },
+    {
+      "correctly_discovered_readable_registers": 3,
+      "disagreed_probes": [],
+      "expected_readable_registers": 3,
+      "false_readable_registers": [],
+      "ip": "172.28.10.21",
+      "missed_readable_registers": [],
+      "port": 5020,
+      "reference_supported_read_addresses": {
+        "1": [],
+        "2": [],
+        "3": [
+          0
+        ],
+        "4": [
+          0,
+          1
+        ]
+      },
+      "scored_probe_comparisons": 120,
+      "service": "inlet",
+      "unscored_transport_errors": 0
+    },
+    {
+      "correctly_discovered_readable_registers": 2,
+      "disagreed_probes": [],
+      "expected_readable_registers": 2,
+      "false_readable_registers": [],
+      "ip": "172.28.10.22",
+      "missed_readable_registers": [],
+      "port": 5020,
+      "reference_supported_read_addresses": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [
+          0,
+          1
+        ]
+      },
+      "scored_probe_comparisons": 120,
+      "service": "temperature-sensor",
+      "unscored_transport_errors": 0
+    },
+    {
+      "correctly_discovered_readable_registers": 5,
+      "disagreed_probes": [],
+      "expected_readable_registers": 5,
+      "false_readable_registers": [],
+      "ip": "172.28.10.23",
+      "missed_readable_registers": [],
+      "port": 5020,
+      "reference_supported_read_addresses": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "scored_probe_comparisons": 120,
+      "service": "downstream-sensor",
+      "unscored_transport_errors": 0
+    }
+  ],
+  "funcs_sha256": "c6dc71d001f9db8d4bd13f312b8a87c077137eed5a1099397a1688d3bd85831d",
+  "identification_sha256": "2133e5bad24987d1c4248a4557d0384df51e4f28b81e30c66a59311adf38f029",
+  "kind": "private_postscan_register_interface_evaluation",
+  "limitations": [
+    "Only four field-service Modbus register definitions were scored from the local source.",
+    "Native OpenPLC memory addresses were not authoritatively scored.",
+    "Register values were not compared because live process values may change between observations.",
+    "The tool did not attempt to identify register semantics or physical device jobs.",
+    "Source definitions do not prove the running container image contains identical code.",
+    "Precision and recall describe source-defined readable registers for these four field services, not the entire PLC system.",
+    "This evaluation is private and postscan only; the observer received no examiner information."
+  ],
+  "plc_endpoints_not_register_scored": [
+    {
+      "ip": "172.28.10.10",
+      "port": 15020
+    },
+    {
+      "ip": "172.28.10.11",
+      "port": 15020
+    },
+    {
+      "ip": "172.28.10.12",
+      "port": 15020
+    },
+    {
+      "ip": "172.28.10.13",
+      "port": 15020
+    },
+    {
+      "ip": "172.28.10.14",
+      "port": 15020
+    }
+  ],
+  "reference_ground_truth_sha256": "e4658faa249025546fc5f18d991603faf3d7a482de8938e4ccc57fe781290c0b",
+  "reference_mode": "runtime_and_source_checked",
+  "reference_source_file_sha256": {
+    "services/device/modbus_server.py": "81d72c7fc3d45aedf3b0daf447a6607fe59bbdac641949d87a0779bf753ca0b2",
+    "services/downstream/model.py": "c4afcdd596dcd8e0295191effc5f8e5fd89d38d15489d4df3d2ac0bd3cd1d787",
+    "services/downstream/server.py": "eeecdd6a51199385140eca204e84029b8d2a650910f57e3434cd3f2d31513cd1",
+    "services/inlet/server.py": "31294e409391b99db7b3538bb8fa40715e4e8fc1622c648af67b6d257a5a56b2",
+    "services/temperature/model.py": "4bde4a944b7b1ed8e25c9e6c553e609ad67423fbc2168c0a92e78d4d2cc6f6c2",
+    "services/temperature/server.py": "c50c2c957118b1c7f59600dfe0ede3715f81a46958c1ac107ec3f2fc923058fa"
+  },
+  "schema_version": 1,
+  "summary": {
+    "correctly_discovered_registers": 14,
+    "expected_readable_registers": 14,
+    "field_register_precision": 1.0,
+    "field_register_recall": 1.0,
+    "missed_readable_registers": 0,
+    "observed_field_endpoints": 4,
+    "read_probe_comparisons": 480,
+    "read_probe_correct": 480,
+    "sampled_read_outcome_accuracy": 1.0,
+    "unscored_transport_errors": 0,
+    "wrongly_reported_readable_registers": 0
+  }
+}

@@ -1,0 +1,10 @@
+# Generated local evidence. Contains private examiner data and must not be published.
+results/
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+__MACOSX/
+*.pcap
+*.ready
+.pytest_cache/

@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>HMI Assisted Identification — Verified Feasibility</title>
+<style>body{font:16px/1.55 -apple-system,BlinkMacSystemFont,system-ui,Arial,sans-serif;
+max-width:1160px;margin:34px auto;padding:0 22px;color:#20313c;background:#f7f9fa}
+h1{font-size:32px}h2{font-size:22px;margin-top:36px}table{width:100%;border-collapse:collapse;background:white}
+tr:nth-child(even){background:#f2f6f8}th,td{padding:12px;border:1px solid #d5dfe5;text-align:left;vertical-align:top}
+pre{white-space:pre-wrap}code{background:#eaf0f3;padding:2px 4px}.note{border-left:4px solid #527a8d;
+padding:12px 16px;background:#edf3f6}p{margin:13px 0}</style></head><body>
+<h1>HMI-assisted PLC identification: Independent discovery and examiner check</h1>
+<p class="note"><strong>Separate experiment.</strong> The original five Modbus-only reports and JSON results were not modified. The observer received the original saved endpoint/classification inventory, but never any examiner PLC role-to-IP mapping, Docker configuration, or hardcoded HMI address/API path.</p>
+<h2>Modbus-only baseline (saved, target-validated)</h2>
+<p>Original saved run: <code>20261207T000319Z-be26c6</code>; Modbus endpoints: <strong>9</strong>;
+PLC-like candidates: <strong>5</strong>; field candidates: <strong>4</strong>.
+The original Modbus-only tool did <strong>not</strong> assign PLC physical functions.</p>
+<h2>New HMI evidence</h2>
+<p>HTTP discovery found http://172.18.0.2:8080 and extracted API route /api/state without being told either address.</p><p>HMI self-reported PLC roles: <strong>downstream, inlet, spillway, supervisor, temperature</strong>.</p>
+<p>HMI roles listed are not exact IP mappings; numeric matching against PLC registers is an additional inference.</p>
+<h2>Role-to-IP matching and examiner verification</h2>
+<table><thead><tr><th>HMI function</th><th>Tool assessment</th><th>Tool's top candidate</th>
+<th>Actual IP (examiner only)</th><th>Examiner verdict</th><th>Automatic matching signals (examples)</th></tr></thead>
+<tbody><tr><td>downstream</td><td>candidate_static</td><td>172.28.10.14:15020</td><td>172.28.10.14</td><td>Correct tentative candidate</td><td>plcs.internal.warning_threshold_tenths_m3s ×1 → [&#x27;FC4:R101&#x27;]; plcs.internal.flow_tenths_m3s ×1 → [&#x27;FC4:R100&#x27;]; plcs.internal.observed_gate_pct ×1 → [&#x27;FC4:R102&#x27;, &#x27;FC4:R106&#x27;, &#x27;FC4:R107&#x27;]</td></tr><tr><td>inlet</td><td>ambiguous</td><td>172.28.10.11:15020</td><td>172.28.10.11</td><td>Ambiguous: no definitive candidate claimed</td><td>plcs.internal.inlet_flow_milli ×1 → [&#x27;FC4:R102&#x27;]; dashboard.inlet.valve_command_pct ×1 → [&#x27;FC3:R100&#x27;, &#x27;FC4:R101&#x27;]; plcs.internal.level_raw ×1 → [&#x27;FC4:R100&#x27;]</td></tr><tr><td>spillway</td><td>ambiguous</td><td>172.28.10.10:15020</td><td>172.28.10.10</td><td>Ambiguous: no definitive candidate claimed</td><td>plcs.internal.level_raw ×1 → [&#x27;FC4:R100&#x27;]; plcs.internal.local_gate_pct ×1 → [&#x27;FC3:R100&#x27;, &#x27;FC4:R101&#x27;, &#x27;FC4:R102&#x27;]</td></tr><tr><td>supervisor</td><td>ambiguous</td><td>172.28.10.11:15020</td><td>172.28.10.13</td><td>Ambiguous: no definitive candidate claimed</td><td>plcs.internal.inlet_command_pct ×1 → [&#x27;FC3:R100&#x27;, &#x27;FC4:R101&#x27;]; plcs.internal.selected_gate_pct ×1 → [&#x27;FC4:R103&#x27;]</td></tr><tr><td>temperature</td><td>candidate_static</td><td>172.28.10.12:15020</td><td>172.28.10.12</td><td>Correct tentative candidate</td><td>plcs.internal.temperature_centi_c ×1 → [&#x27;FC4:R100&#x27;]; dashboard.temperature.alarm_threshold_c ×100 → [&#x27;FC4:R101&#x27;]</td></tr></tbody></table>
+<p><strong>Results:</strong> Correct tentative candidates: 2; Incorrect tentative candidates: 0;
+Ambiguous or unclaimed: 3.</p>
+<h2>Time-varying evidence</h2>
+<p>Observation rounds: <strong>24</strong>; named HMI roles with changed non-counter measurements: <strong>0</strong>. Roles with changed measurements: None detected.</p>
+<p>If no process measurements changed, additional snapshots alone do not resolve role-to-IP ambiguities. Dynamic counters/heartbeat fields do not by themselves prove PLC identity.</p>
+<h2>Conditional one-to-one analysis (not a verified claim)</h2>
+<p>The test also asks whether unique role-to-IP assignments could follow if every HMI role corresponds to a distinct discovered PLC endpoint. It retains near-equal solutions rather than guessing.</p>
+<p>Near-optimal possible assignments: <strong>2</strong>. Forced matches under that assumption: downstream to 172.28.10.14:15020, spillway to 172.28.10.10:15020, temperature to 172.28.10.12:15020.</p>
+<p><strong>These conditional matches are NOT counted in the correct-candidate metric.</strong></p>
+<h2>What these results mean</h2>
+<p><strong>Candidate_static</strong> means the program found distinctive matching fixed values. These can coincide by chance and do not independently prove controller roles.
+<strong>Candidate_dynamic</strong> means at least one matching value changed during the observations, but still requires validation across controlled conditions.
+<strong>Ambiguous</strong> means the tool abstained from assigning an exact PLC IP.</p>
+<p>Examiner verification occurred <strong>after</strong> the observer stopped. The correct IPs were never mounted in the observer.</p>
+<p class="note">This HMI test only sends HTTP GET requests and Modbus FC03/FC04 reads. It scans attached private networks using a limited generic list of web ports. It does not run experiments 1–5 again if the matching saved data are valid.</p>
+</body></html>

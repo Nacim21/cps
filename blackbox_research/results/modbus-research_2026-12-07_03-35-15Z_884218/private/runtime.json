@@ -1,0 +1,68 @@
+{
+  "candidate_ports": [
+    5020,
+    15020
+  ],
+  "containers": {
+    "device": {
+      "id": "001c6f6fb877b5824b82afc1176e05cd95ff2502af612743f790cd27da133e98",
+      "image_id": "sha256:79da07e51b6fbfdd0bcc39f1186298750cbb06576a3fc2df192550c28fced81d",
+      "started_at": "2026-12-07T03:11:09.625366763Z"
+    },
+    "downstream-sensor": {
+      "id": "d454db8e09a022d6e4568eeafd762e06c4c2c4e22c9530f8c8349674a96cc766",
+      "image_id": "sha256:5553aacbae2d36f50e9e898d14ef4fe81ad866f2c7eeffbf4e7a13818ebd353c",
+      "started_at": "2026-12-07T03:10:35.900375387Z"
+    },
+    "hmi": {
+      "id": "f05d63d09a6a17625e272ab7cfd4ca3dbee409ba67d988cd1eb829dcdccf70c9",
+      "image_id": "sha256:4ff7188f4b67005c250b9e3b04e17a6f641071dca2451d8556d400f418863f74",
+      "started_at": "2026-12-05T19:07:10.276293297Z"
+    },
+    "inlet": {
+      "id": "5d02873cdaaf21ec6831318396d976d429bbdf0dc7e1f82d5196fae8d4e89fe0",
+      "image_id": "sha256:457eec1e57f69e94b47cc7c31d5e1beaf53822b1bd43d62149a3c863b33a4eee",
+      "started_at": "2026-12-05T19:07:09.919131672Z"
+    },
+    "openplc": {
+      "id": "e3394737934cadcdc2322d8c1c7d97d67acc61664fff857cb270c86653de8ea7",
+      "image_id": "sha256:90ef5010700aa3aaa7f316dc1669f4a085e4e1100581e579c5511c9dff037ab1",
+      "started_at": "2026-12-05T19:07:10.101483297Z"
+    },
+    "openplc-downstream": {
+      "id": "2124ba7f6cf6d4c1c75e19d27f64888dbe7ed5c359dbac8d8eb7f81447104b05",
+      "image_id": "sha256:f268d3834d21cce914d39b2544acc576a5647483ef76dc1ed98e94cd990360c0",
+      "started_at": "2026-12-05T19:07:10.145463381Z"
+    },
+    "openplc-inlet": {
+      "id": "7c887b8595e7f8d6aa7545c7ff75be0e3dbb4d21278b9d7a40150e84a897ecb1",
+      "image_id": "sha256:70f7dd8e482fedfc009479238fae9eff50610c2496ac05cb07af0ad0d32054f6",
+      "started_at": "2026-12-05T19:07:10.011080672Z"
+    },
+    "openplc-supervisor": {
+      "id": "9de91ddaeea849b6154d0285ab41be9173e7dc2e0876735871867c206b9f043e",
+      "image_id": "sha256:28175bf9e7e62f97fb2a57ac22a19e1067a68f7a760027ed45a161ab7a1209f1",
+      "started_at": "2026-12-05T19:07:10.232946881Z"
+    },
+    "openplc-temp": {
+      "id": "db70932f6745b463945dee46711772378da8975ab2c8e0841dec6b22ec36dcff",
+      "image_id": "sha256:98af211cf111f34217d6e2ae0757709afc2ec75ba03dcc8360674d03a89e9896",
+      "started_at": "2026-12-05T19:07:10.189437214Z"
+    },
+    "temperature-sensor": {
+      "id": "9814e352cfd8357a0cbce623db7ba89462443cba5eeb44e813a714b64f30ccc5",
+      "image_id": "sha256:0ecfaacfdca384a56521a3cd8cbf1b7935f5d8f72d5c0d1cbe31bbaa0333ca86",
+      "started_at": "2026-12-07T03:11:42.363073334Z"
+    }
+  },
+  "git_commit": "1f1a7f26f796a2a37a8ce757a0e0e0813abcaafb",
+  "git_status": [
+    "?? blackbox_research/",
+    "?? hmi_dependency_trial/"
+  ],
+  "lab_dir": "/Users/mttahmina/cps-blackbox-research/testbed/dam-lab",
+  "network": "modbus-dam-lab_modbus-lab",
+  "project": "modbus-dam-lab",
+  "subnet": "172.28.10.0/24",
+  "unit_prior": 1
+}

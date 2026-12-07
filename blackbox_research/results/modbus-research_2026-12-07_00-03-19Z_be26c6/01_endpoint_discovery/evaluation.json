@@ -1,0 +1,207 @@
+{
+  "accepted_write_relationships": {
+    "claimed": 0,
+    "correct": 0,
+    "expected": 2,
+    "false_claims": [],
+    "missing": [
+      [
+        "172.28.10.10",
+        "172.28.10.20",
+        5020
+      ],
+      [
+        "172.28.10.11",
+        "172.28.10.21",
+        5020
+      ]
+    ],
+    "precision": null,
+    "recall": 0.0,
+    "status": "insufficient_observation"
+  },
+  "communication_graph": {
+    "claimed": 0,
+    "correct": 0,
+    "expected": 12,
+    "false_claims": [],
+    "missing": [
+      [
+        "172.28.10.10",
+        "172.28.10.13",
+        15020
+      ],
+      [
+        "172.28.10.10",
+        "172.28.10.20",
+        5020
+      ],
+      [
+        "172.28.10.11",
+        "172.28.10.10",
+        15020
+      ],
+      [
+        "172.28.10.11",
+        "172.28.10.20",
+        5020
+      ],
+      [
+        "172.28.10.11",
+        "172.28.10.21",
+        5020
+      ],
+      [
+        "172.28.10.12",
+        "172.28.10.10",
+        15020
+      ],
+      [
+        "172.28.10.12",
+        "172.28.10.22",
+        5020
+      ],
+      [
+        "172.28.10.13",
+        "172.28.10.10",
+        15020
+      ],
+      [
+        "172.28.10.13",
+        "172.28.10.11",
+        15020
+      ],
+      [
+        "172.28.10.13",
+        "172.28.10.12",
+        15020
+      ],
+      [
+        "172.28.10.14",
+        "172.28.10.10",
+        15020
+      ],
+      [
+        "172.28.10.14",
+        "172.28.10.23",
+        5020
+      ]
+    ],
+    "precision": null,
+    "recall": 0.0,
+    "status": "insufficient_observation",
+    "threshold_pass": null
+  },
+  "edges_without_request_evidence": [],
+  "endpoints": {
+    "claimed": 9,
+    "correct": 9,
+    "expected": 9,
+    "false_claims": [],
+    "missing": [],
+    "precision": 1.0,
+    "recall": 1.0,
+    "status": "evaluated",
+    "threshold_pass": true
+  },
+  "excluded_non_plc_edges": [],
+  "limits": [
+    "Expected communication is configured intent; absence in a short capture is reported as missing evidence.",
+    "Structural-role tags are proxies, not recovered physical meanings or causal proof.",
+    "Accepted writes establish protocol acceptance, not physical actuation.",
+    "The optional held-out observational predictor is scored separately, not by this discovery score."
+  ],
+  "mode": "active_queries",
+  "physical_roles": {
+    "accuracy": 0.0,
+    "classified": 0,
+    "correct": 0,
+    "expected": 5,
+    "status": "not_demonstrated",
+    "unknown": 5
+  },
+  "predictions_sha256": "2be938a11389f93a42bc7524f547ed059be49701cc4d8fc06ebbc70a0e51ec56",
+  "profile": "five-plc-dam-lab-v1",
+  "quality": {
+    "candidates_tried": 508,
+    "confirmed_endpoints": 9,
+    "elapsed_seconds": 44.378,
+    "requests_attempted": 517
+  },
+  "role_details": [
+    {
+      "correct": false,
+      "expected_physical_role": "spillway",
+      "expected_role": "command_writer",
+      "ip": "172.28.10.10",
+      "physical_correct": false,
+      "predicted_physical_role": "unknown",
+      "predicted_role": "unknown",
+      "service": "openplc"
+    },
+    {
+      "correct": false,
+      "expected_physical_role": "inlet",
+      "expected_role": "command_writer",
+      "ip": "172.28.10.11",
+      "physical_correct": false,
+      "predicted_physical_role": "unknown",
+      "predicted_role": "unknown",
+      "service": "openplc-inlet"
+    },
+    {
+      "correct": false,
+      "expected_physical_role": "temperature",
+      "expected_role": "observer_candidate",
+      "ip": "172.28.10.12",
+      "physical_correct": false,
+      "predicted_physical_role": "unknown",
+      "predicted_role": "unknown",
+      "service": "openplc-temp"
+    },
+    {
+      "correct": false,
+      "expected_physical_role": "supervisor",
+      "expected_role": "aggregator_candidate",
+      "ip": "172.28.10.13",
+      "physical_correct": false,
+      "predicted_physical_role": "unknown",
+      "predicted_role": "unknown",
+      "service": "openplc-supervisor"
+    },
+    {
+      "correct": false,
+      "expected_physical_role": "downstream",
+      "expected_role": "observer_candidate",
+      "ip": "172.28.10.14",
+      "physical_correct": false,
+      "predicted_physical_role": "unknown",
+      "predicted_role": "unknown",
+      "service": "openplc-downstream"
+    }
+  ],
+  "schema_version": 1,
+  "semantic_reference": {
+    "changed_files": [],
+    "note": "Physical names are examiner labels reviewed against the supplied ZIP. Changed ST needs manual review.",
+    "verified": true
+  },
+  "stage_status": "inventory_pass",
+  "structural_roles": {
+    "accuracy": 0.0,
+    "classified": 0,
+    "correct": 0,
+    "coverage": 0.0,
+    "expected": 5,
+    "status": "insufficient_observation",
+    "threshold_pass": null,
+    "unknown": 5
+  },
+  "thresholds": {
+    "edge_precision_min": 0.9,
+    "edge_recall_min": 0.8,
+    "endpoint_precision_min": 1.0,
+    "endpoint_recall_min": 1.0,
+    "structural_role_accuracy_min": 0.8
+  }
+}
