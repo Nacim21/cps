@@ -5,6 +5,7 @@ import json
 import subprocess
 import sys
 import threading
+from datetime import datetime, timezone
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -26,6 +27,87 @@ STATE = {
     "status": "idle",
     "message": "Ready to reset environment."
 }
+
+
+TEST_STATE = {
+    "status": "idle",
+    "message": "Ready to run test.",
+    "result_file": None,
+}
+
+
+def run_test():
+    result_file = None
+
+    try:
+        script = ROOT.parents[1] / "fuzzer/stage-p/mbmeas.py"
+
+        output_dir = ROOT / "captures/experiments/hmi-tests"
+        output_dir.mkdir(parents=True, exist_ok=True)
+
+        timestamp = datetime.now(timezone.utc).strftime(
+            "%Y%m%dT%H%M%S%fZ"
+        )
+
+        output = output_dir / f"timing_{timestamp}.jsonl"
+
+        command = [
+            "docker", "run", "--rm", "-i",
+            "--network", "modbus-dam-lab_modbus-lab",
+            "--entrypoint", "python",
+            "modbus-dam-lab-inlet",
+            "-", "timing", "172.28.10.20", "5020", "1", "10",
+        ]
+
+        with script.open("r") as source:
+            result = subprocess.run(
+                command,
+                stdin=source,
+                capture_output=True,
+                text=True,
+                cwd=ROOT,
+                check=True,
+            )
+
+        records = [
+            json.loads(line)
+            for line in result.stdout.splitlines()
+            if line.strip()
+        ]
+
+        samples = [
+            r for r in records
+            if r.get("tag") == "timing_sample"
+        ]
+
+        normal = sum(
+            r.get("rt") == "normal" for r in samples
+        )
+
+        output.write_text(result.stdout, encoding="utf-8")
+        result_file = str(output.relative_to(ROOT))
+
+        if len(samples) != 10:
+            raise RuntimeError("Incomplete measurement results.")
+
+        status = "success"
+        message = (
+            f"Test completed. {normal}/10 normal responses."
+        )
+
+        print(f"Results saved: {output}", flush=True)
+
+    except Exception as exc:
+        print(f"Test failed: {exc}", flush=True)
+        status = "error"
+        message = "Test failed. Check host terminal."
+
+    with LOCK:
+        TEST_STATE.update(
+            status=status,
+            message=message,
+            result_file=result_file,
+        )
 
 
 def run_reset():
@@ -96,7 +178,7 @@ class Handler(BaseHTTPRequestHandler):
         )
         self.send_header(
             "Access-Control-Allow-Headers",
-            "X-Lab-Reset"
+            "X-Lab-Reset, X-Lab-Test"
         )
         self.end_headers()
 
@@ -104,11 +186,20 @@ class Handler(BaseHTTPRequestHandler):
         if not self.allowed_request():
             return self.send_json({"error": "Forbidden"}, 403)
 
-        if self.path != "/api/reset/status":
-            return self.send_json({"error": "Not found"}, 404)
-
         with LOCK:
-            state = dict(STATE)
+            if self.path == "/api/reset/status":
+                state = dict(STATE)
+            elif self.path == "/api/test/status":
+                state = dict(TEST_STATE)
+            elif self.path == "/api/operations/status":
+                state = {
+                    "reset": dict(STATE),
+                    "test": dict(TEST_STATE),
+                }
+            else:
+                return self.send_json(
+                    {"error": "Not found"}, 404
+                )
 
         self.send_json(state)
 
@@ -116,27 +207,45 @@ class Handler(BaseHTTPRequestHandler):
         if not self.allowed_request():
             return self.send_json({"error": "Forbidden"}, 403)
 
-        if self.path != "/api/reset":
-            return self.send_json({"error": "Not found"}, 404)
+        if self.path == "/api/reset":
+            header = "X-Lab-Reset"
+            state = STATE
+            worker = run_reset
+            message = "Restoring the lab environment..."
 
-        if self.headers.get("X-Lab-Reset") != "1":
+        elif self.path == "/api/test":
+            header = "X-Lab-Test"
+            state = TEST_STATE
+            worker = run_test
+            message = "Running read-only Modbus test..."
+
+        else:
+            return self.send_json(
+                {"error": "Not found"}, 404
+            )
+
+        if self.headers.get(header) != "1":
             return self.send_json({"error": "Forbidden"}, 403)
 
         with LOCK:
-            if STATE["status"] == "running":
+            if (
+                STATE["status"] == "running"
+                or TEST_STATE["status"] == "running"
+            ):
                 return self.send_json(
-                    {"error": "Reset already running"}, 409
+                    {"error": "Another operation is running"},
+                    409,
                 )
 
-            STATE.update(
-                status="running",
-                message="Restoring the lab environment..."
-            )
+            state.update(status="running", message=message)
 
-        threading.Thread(target=run_reset).start()
+            if state is TEST_STATE:
+                state["result_file"] = None
+
+        threading.Thread(target=worker).start()
 
         self.send_json(
-            {"status": "running", "message": "Reset started."},
+            {"status": "running", "message": message},
             202,
         )
 

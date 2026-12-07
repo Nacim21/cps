@@ -105,14 +105,14 @@
       cursor: not-allowed;
     }
 
-    #reset-status {
+    #reset-status, #test-status {
       font-weight: bold;
       font-size: 12px;
     }
 
-    #reset-status.running { color: #805900; }
-    #reset-status.success { color: var(--aqua); }
-    #reset-status.error { color: var(--red); }
+    #reset-status.running, #test-status.running { color: #805900; }
+    #reset-status.success, #test-status.success { color: var(--aqua); }
+    #reset-status.error, #test-status.error { color: var(--red); }
 
     .resetting .grid {
       opacity: 0.6;
@@ -287,6 +287,13 @@
     <span id="reset-status" role="status" aria-live="polite">
       Checking reset service...
     </span>
+
+    <button id="test-button" type="button" disabled>
+      Run Test
+    </button>
+    <span id="test-status" role="status" aria-live="polite">
+      Checking test service...
+    </span>
   </div>
 <main class="grid">
     <section class="panel"><div class="row"><h3>Reservoir water level</h3><span id="reservoir-online" class="tag warn">OFFLINE</span></div><div class="value"><span id="level">--</span><span class="unit"> %</span></div><p class="muted small">Reported by Modbus reservoir sensor</p><div class="track"><div id="level-fill" class="fill"></div></div><div class="row small muted"><span>0% • Empty</span><span>70% • High threshold</span><span>100% • Full</span></div><svg class="trend" viewBox="0 0 560 140" preserveAspectRatio="none" role="img" aria-label="Water level history"><path d="M0 35H560M0 70H560M0 105H560" fill="none" stroke="#283e53" stroke-width="1"/><polyline id="trend" points="" fill="none" stroke="#48d5c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg><div class="legend"><span style="color:var(--aqua)">●</span> Water level over the last 60 samples</div></section>
@@ -311,7 +318,7 @@
       <div class="row small"><span>PLC 1 peer freshness</span><strong id="downstream-peer">--</strong></div>
       <p class="muted small">Educational estimate only. Monitoring-only, no gate control.</p></section>
     <section class="panel wide"><div class="row"><h3>OpenPLC controllers (spillway + inlet + temperature + supervisor + downstream)</h3><span class="small muted" id="plc-age">Awaiting telemetry</span></div><div class="metric-grid"><div class="metric"><div class="eyebrow">Scan counter</div><strong id="cycles">--</strong></div><div class="metric"><div class="eyebrow">High water alarm</div><strong id="alarm">--</strong></div><div class="metric"><div class="eyebrow">Gate mismatches</div><strong id="gate-count">--</strong></div><div class="metric"><div class="eyebrow">Inlet mismatches</div><strong id="inlet-count">--</strong></div><div class="metric"><div class="eyebrow">Current inlet mismatch</div><strong id="inlet-mismatch">--</strong></div><div class="metric"><div class="eyebrow">PLC status</div><strong id="plc-status">--</strong></div></div></section>
-    <section class="panel"><h3>System health</h3><div class="row small"><span>Reservoir Modbus</span><strong id="dev-health">Unknown</strong></div><div class="divider"></div><div class="row small"><span>Inlet Modbus</span><strong id="inlet-health">Unknown</strong></div><div class="divider"></div><div class="row small"><span>PLC telemetry</span><strong id="plc-health">Unknown</strong></div><div class="divider"></div><p class="muted small">Monitoring and lab reset only. Actuator commands originate from PLC control logic.</p></section>
+    <section class="panel"><h3>System health</h3><div class="row small"><span>Reservoir Modbus</span><strong id="dev-health">Unknown</strong></div><div class="divider"></div><div class="row small"><span>Inlet Modbus</span><strong id="inlet-health">Unknown</strong></div><div class="divider"></div><div class="row small"><span>PLC telemetry</span><strong id="plc-health">Unknown</strong></div><div class="divider"></div><p class="muted small">Monitoring, lab reset, and read-only testing. Actuator commands originate from PLC control logic.</p></section>
   </main><div class="foot"><span>Educational testbed • No industrial equipment attached</span><span>Port 8080 • Localhost only</span></div>
 </div>
 <script>
@@ -354,108 +361,160 @@ update();setInterval(update,1500);
 </script>
 
 <script>
-const resetURL = 'http://127.0.0.1:8081/api/reset';
+const apiURL = 'http://127.0.0.1:8081/api';
+
 const resetButton = document.getElementById('reset-button');
 const resetStatus = document.getElementById('reset-status');
+const testButton = document.getElementById('test-button');
+const testStatus = document.getElementById('test-status');
 
-let resetState = 'unknown';
-let resetRequest = false;
+let previousReset = 'unknown';
+let requestPending = false;
 
-function displayReset(data) {
-  const previous = resetState;
-  resetState = data.status;
+function disableControls() {
+  resetButton.disabled = true;
+  testButton.disabled = true;
+}
 
-  resetButton.disabled =
-    !['idle', 'success', 'error'].includes(resetState);
+function displayOperations(data) {
+  const reset = data.reset;
+  const test = data.test;
 
-  resetStatus.className = resetState;
-  resetStatus.textContent = data.message;
+  const busy =
+    reset.status === 'running' ||
+    test.status === 'running';
+
+  resetButton.disabled = busy;
+  testButton.disabled = busy;
+
+  resetStatus.className = reset.status;
+  resetStatus.textContent = reset.message;
+
+  testStatus.className = test.status;
+  testStatus.textContent = test.message;
+
+  resetButton.textContent =
+    reset.status === 'running'
+      ? 'Resetting...'
+      : 'Reset Environment';
+
+  testButton.textContent =
+    test.status === 'running'
+      ? 'Running Test...'
+      : 'Run Test';
 
   document.body.classList.toggle(
-    'resetting', resetState === 'running'
+    'resetting', reset.status === 'running'
   );
 
-  if (resetState === 'running') {
-    resetButton.textContent = 'Resetting...';
+  if (reset.status === 'running') {
     resetStatus.textContent =
       'Reset in progress. PLC readings may be stale.';
-  } else {
-    resetButton.textContent = 'Reset Environment';
   }
 
   if (
-    resetState === 'success' &&
-    previous !== 'success'
+    reset.status === 'success' &&
+    previousReset !== 'success'
   ) {
     history.length = 0;
     document.getElementById('trend')
       .setAttribute('points', '');
   }
+
+  previousReset = reset.status;
 }
 
-async function checkResetStatus() {
-  if (resetRequest) return;
+async function refreshOperations() {
+  if (requestPending) return;
 
-  resetRequest = true;
+  requestPending = true;
 
   try {
-    const response = await fetch(resetURL + '/status', {
-      cache: 'no-store'
-    });
+    const response = await fetch(
+      apiURL + '/operations/status',
+      { cache: 'no-store' }
+    );
 
     if (!response.ok) {
-      throw new Error('Reset service unavailable');
+      throw new Error('Service unavailable');
     }
 
-    displayReset(await response.json());
+    displayOperations(await response.json());
 
   } catch (error) {
-    resetButton.disabled = true;
+    disableControls();
+
     resetStatus.className = 'error';
+    testStatus.className = 'error';
+
     resetStatus.textContent =
-      'Reset service unavailable. Check host terminal.';
+      'Host service unavailable.';
+
+    testStatus.textContent =
+      'Check host terminal.';
+
   } finally {
-    resetRequest = false;
+    requestPending = false;
   }
 }
 
-resetButton.addEventListener('click', async () => {
-  if (resetRequest || resetState === 'running') return;
+async function startOperation(operation) {
+  if (requestPending) return;
 
-  const confirmed = window.confirm(
-    'Stop any active fuzzing experiment first. ' +
-    'Reset all five PLCs and simulated field devices? ' +
-    'Saved captures will be preserved.'
-  );
+  requestPending = true;
+  disableControls();
 
-  if (!confirmed) return;
+  const header = operation === 'reset'
+    ? 'X-Lab-Reset'
+    : 'X-Lab-Test';
 
-  resetRequest = true;
-  resetButton.disabled = true;
+  const statusElement = operation === 'reset'
+    ? resetStatus
+    : testStatus;
 
   try {
-    const response = await fetch(resetURL, {
-      method: 'POST',
-      headers: { 'X-Lab-Reset': '1' }
-    });
+    const response = await fetch(
+      apiURL + '/' + operation,
+      {
+        method: 'POST',
+        headers: { [header]: '1' }
+      }
+    );
 
     if (!response.ok) {
-      throw new Error('Reset request failed');
+      throw new Error('Operation request failed');
     }
 
-    displayReset(await response.json());
+    const data = await response.json();
+    statusElement.className = data.status;
+    statusElement.textContent = data.message;
 
   } catch (error) {
-    resetStatus.className = 'error';
-    resetStatus.textContent =
-      'Unable to confirm reset request. Checking status...';
+    statusElement.className = 'error';
+    statusElement.textContent =
+      'Unable to confirm request. Checking status...';
+
   } finally {
-    resetRequest = false;
-    checkResetStatus();
+    requestPending = false;
+    await refreshOperations();
+  }
+}
+
+resetButton.addEventListener('click', () => {
+  if (window.confirm(
+    'Reset all five PLCs and simulated field devices? ' +
+    'Stop any external experiment first. ' +
+    'Saved captures will be preserved.'
+  )) {
+    startOperation('reset');
   }
 });
 
-checkResetStatus();
-setInterval(checkResetStatus, 2000);
+testButton.addEventListener('click', () => {
+  startOperation('test');
+});
+
+refreshOperations();
+setInterval(refreshOperations, 2000);
 </script>
 </body></html>

@@ -116,3 +116,51 @@ browser must be on that same host, to enable the reset button.
 The dashboard remains available for monitoring when the
 reset service is not running. Reset functionality is intended
 only for the isolated educational simulation environment.
+
+### Run Test from the HMI
+
+The HMI includes a Run Test button that allows operators
+to launch a preliminary read-only Modbus measurement
+directly from the dashboard.
+
+Start the Docker environment:
+
+    docker compose up --build -d
+
+Start the host-side operation server:
+
+    python3 scripts/hmi_reset_server.py
+
+Open the dashboard at:
+
+    http://localhost:8080
+
+The Run Test functionality:
+
+- Executes the existing Stage P measurement harness.
+- Performs ten read-only Modbus timing measurements.
+- Uses a temporary container on the isolated lab network.
+- Displays execution status directly on the HMI.
+- Prevents concurrent dashboard-triggered tests and resets.
+- Generates uniquely timestamped JSONL results.
+- Preserves previous results across environment resets.
+
+Generated results are stored in:
+
+    captures/experiments/hmi-tests/
+
+Backend endpoints:
+
+- POST /api/test
+- GET /api/test/status
+- GET /api/operations/status
+
+The existing reset endpoints remain supported.
+
+The current runner performs preliminary measurements.
+The final adaptive fuzzer can be integrated into the
+same execution framework when available.
+
+The JSONL output can be consumed by the separate
+HTML reporting component. Generated experimental
+results are excluded from version control.
