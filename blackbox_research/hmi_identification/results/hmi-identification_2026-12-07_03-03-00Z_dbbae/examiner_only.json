@@ -1,0 +1,531 @@
+{
+  "ground_truth_role_to_ip": {
+    "spillway": "172.28.10.10",
+    "inlet": "172.28.10.11",
+    "temperature": "172.28.10.12",
+    "supervisor": "172.28.10.13",
+    "downstream": "172.28.10.14"
+  },
+  "observer_evaluations": [
+    {
+      "hmi_role": "downstream",
+      "observer_status": "candidate_static",
+      "observer_candidate": "172.28.10.14:15020",
+      "actual_ip": "172.28.10.14",
+      "top_candidate_happens_to_match": true,
+      "evaluation": "Correct tentative candidate",
+      "evidence": [
+        {
+          "hmi_field": "plcs.internal.warning_threshold_tenths_m3s",
+          "scale": 1,
+          "sequence": [
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500,
+            1500
+          ],
+          "modbus_registers": [
+            "FC4:R101"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 1.0
+        },
+        {
+          "hmi_field": "plcs.internal.flow_tenths_m3s",
+          "scale": 1,
+          "sequence": [
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500
+          ],
+          "modbus_registers": [
+            "FC4:R100"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 1.0
+        },
+        {
+          "hmi_field": "plcs.internal.observed_gate_pct",
+          "scale": 1,
+          "sequence": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "modbus_registers": [
+            "FC4:R102",
+            "FC4:R106",
+            "FC4:R107"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 0.05
+        }
+      ]
+    },
+    {
+      "hmi_role": "inlet",
+      "observer_status": "ambiguous",
+      "observer_candidate": "172.28.10.11:15020",
+      "actual_ip": "172.28.10.11",
+      "top_candidate_happens_to_match": true,
+      "evaluation": "Ambiguous: no definitive candidate claimed",
+      "evidence": [
+        {
+          "hmi_field": "plcs.internal.inlet_flow_milli",
+          "scale": 1,
+          "sequence": [
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250,
+            250
+          ],
+          "modbus_registers": [
+            "FC4:R102"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 0.5
+        },
+        {
+          "hmi_field": "dashboard.inlet.valve_command_pct",
+          "scale": 1,
+          "sequence": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "modbus_registers": [
+            "FC3:R100",
+            "FC4:R101"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 0.25
+        },
+        {
+          "hmi_field": "plcs.internal.level_raw",
+          "scale": 1,
+          "sequence": [
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500
+          ],
+          "modbus_registers": [
+            "FC4:R100"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 0.125
+        },
+        {
+          "hmi_field": "plcs.internal.peer_gate_desired",
+          "scale": 1,
+          "sequence": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "modbus_registers": [
+            "FC4:R103"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 0.05
+        }
+      ]
+    },
+    {
+      "hmi_role": "spillway",
+      "observer_status": "ambiguous",
+      "observer_candidate": "172.28.10.10:15020",
+      "actual_ip": "172.28.10.10",
+      "top_candidate_happens_to_match": true,
+      "evaluation": "Ambiguous: no definitive candidate claimed",
+      "evidence": [
+        {
+          "hmi_field": "plcs.internal.level_raw",
+          "scale": 1,
+          "sequence": [
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500,
+            6500
+          ],
+          "modbus_registers": [
+            "FC4:R100"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 0.125
+        },
+        {
+          "hmi_field": "plcs.internal.local_gate_pct",
+          "scale": 1,
+          "sequence": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "modbus_registers": [
+            "FC3:R100",
+            "FC4:R101",
+            "FC4:R102"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 0.05
+        }
+      ]
+    },
+    {
+      "hmi_role": "supervisor",
+      "observer_status": "ambiguous",
+      "observer_candidate": "172.28.10.11:15020",
+      "actual_ip": "172.28.10.13",
+      "top_candidate_happens_to_match": false,
+      "evaluation": "Ambiguous: no definitive candidate claimed",
+      "evidence": [
+        {
+          "hmi_field": "plcs.internal.inlet_command_pct",
+          "scale": 1,
+          "sequence": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "modbus_registers": [
+            "FC3:R100",
+            "FC4:R101"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 0.25
+        },
+        {
+          "hmi_field": "plcs.internal.selected_gate_pct",
+          "scale": 1,
+          "sequence": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "modbus_registers": [
+            "FC4:R103"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 0.05
+        }
+      ]
+    },
+    {
+      "hmi_role": "temperature",
+      "observer_status": "candidate_static",
+      "observer_candidate": "172.28.10.12:15020",
+      "actual_ip": "172.28.10.12",
+      "top_candidate_happens_to_match": true,
+      "evaluation": "Correct tentative candidate",
+      "evidence": [
+        {
+          "hmi_field": "plcs.internal.temperature_centi_c",
+          "scale": 1,
+          "sequence": [
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400,
+            2400
+          ],
+          "modbus_registers": [
+            "FC4:R100"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 1.0
+        },
+        {
+          "hmi_field": "dashboard.temperature.alarm_threshold_c",
+          "scale": 100,
+          "sequence": [
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200,
+            3200
+          ],
+          "modbus_registers": [
+            "FC4:R101"
+          ],
+          "is_dynamic": false,
+          "score_contribution": 0.75
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "saved_modbus_endpoints": 9,
+    "saved_plc_candidates": 5,
+    "hmi_discovered": true,
+    "hmi_roles_seen": 5,
+    "correct_tentative_candidates": 2,
+    "incorrect_tentative_candidates": 0,
+    "ambiguous_roles": 3
+  }
+}

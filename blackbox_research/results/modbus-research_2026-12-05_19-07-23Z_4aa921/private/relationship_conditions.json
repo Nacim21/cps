@@ -1,0 +1,44 @@
+{
+  "collector": "own_read_only_replies",
+  "events": [
+    {
+      "hold_seconds": 30,
+      "label": "temperature_high",
+      "service": "temperature-sensor",
+      "timestamp_utc": "2026-12-05T20:24:19.410045+00:00"
+    },
+    {
+      "hold_seconds": 25,
+      "label": "temperature_restore",
+      "service": "temperature-sensor",
+      "timestamp_utc": "2026-12-05T20:24:52.692898+00:00"
+    },
+    {
+      "hold_seconds": 35,
+      "label": "reservoir_high",
+      "service": "device",
+      "timestamp_utc": "2026-12-05T20:25:20.975921+00:00"
+    },
+    {
+      "hold_seconds": 25,
+      "label": "reservoir_restore",
+      "service": "device",
+      "timestamp_utc": "2026-12-05T20:25:59.284371+00:00"
+    },
+    {
+      "hold_seconds": 30,
+      "label": "downstream_bias",
+      "service": "downstream-sensor",
+      "timestamp_utc": "2026-12-05T20:26:27.568054+00:00"
+    },
+    {
+      "hold_seconds": 20,
+      "label": "downstream_restore",
+      "service": "downstream-sensor",
+      "timestamp_utc": "2026-12-05T20:27:00.848149+00:00"
+    }
+  ],
+  "kind": "examiner_only_simulation_conditions",
+  "restored_utc": "2026-12-05T20:27:30.595054+00:00",
+  "warning": "EXAMINER ONLY. Do not mount this directory in the black-box tool."
+}

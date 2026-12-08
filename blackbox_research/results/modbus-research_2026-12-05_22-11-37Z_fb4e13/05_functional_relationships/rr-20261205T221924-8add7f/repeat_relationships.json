@@ -1,0 +1,819 @@
+{
+  "candidates": [
+    {
+      "a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "b": {
+        "address": 0,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 7,
+      "matches": [
+        {
+          "direction": "same",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "same",
+          "round_a": 12,
+          "round_b": 12
+        },
+        {
+          "direction": "opposite",
+          "round_a": 35,
+          "round_b": 35
+        },
+        {
+          "direction": "same",
+          "round_a": 38,
+          "round_b": 38
+        },
+        {
+          "direction": "same",
+          "round_a": 60,
+          "round_b": 60
+        },
+        {
+          "direction": "same",
+          "round_a": 63,
+          "round_b": 63
+        },
+        {
+          "direction": "same",
+          "round_a": 87,
+          "round_b": 87
+        }
+      ],
+      "opposite_direction": 1,
+      "overlap_ratio": 0.538,
+      "same_direction": 6
+    },
+    {
+      "a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 3
+      },
+      "b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 3
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 13,
+          "round_b": 14
+        },
+        {
+          "direction": "same",
+          "round_a": 35,
+          "round_b": 36
+        },
+        {
+          "direction": "opposite",
+          "round_a": 40,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 61,
+          "round_b": 61
+        },
+        {
+          "direction": "opposite",
+          "round_a": 65,
+          "round_b": 65
+        }
+      ],
+      "opposite_direction": 5,
+      "overlap_ratio": 1.0,
+      "same_direction": 1
+    },
+    {
+      "a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 3
+      },
+      "b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 13,
+          "round_b": 14
+        },
+        {
+          "direction": "same",
+          "round_a": 35,
+          "round_b": 36
+        },
+        {
+          "direction": "opposite",
+          "round_a": 40,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 61,
+          "round_b": 61
+        },
+        {
+          "direction": "opposite",
+          "round_a": 65,
+          "round_b": 65
+        }
+      ],
+      "opposite_direction": 5,
+      "overlap_ratio": 1.0,
+      "same_direction": 1
+    },
+    {
+      "a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 3
+      },
+      "b": {
+        "address": 1,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 13,
+          "round_b": 14
+        },
+        {
+          "direction": "same",
+          "round_a": 35,
+          "round_b": 36
+        },
+        {
+          "direction": "opposite",
+          "round_a": 40,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 61,
+          "round_b": 61
+        },
+        {
+          "direction": "opposite",
+          "round_a": 65,
+          "round_b": 65
+        }
+      ],
+      "opposite_direction": 5,
+      "overlap_ratio": 1.0,
+      "same_direction": 1
+    },
+    {
+      "a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 3
+      },
+      "b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "same",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "same",
+          "round_a": 13,
+          "round_b": 13
+        },
+        {
+          "direction": "same",
+          "round_a": 35,
+          "round_b": 35
+        },
+        {
+          "direction": "same",
+          "round_a": 40,
+          "round_b": 40
+        },
+        {
+          "direction": "same",
+          "round_a": 61,
+          "round_b": 60
+        },
+        {
+          "direction": "same",
+          "round_a": 65,
+          "round_b": 64
+        }
+      ],
+      "opposite_direction": 0,
+      "overlap_ratio": 1.0,
+      "same_direction": 6
+    },
+    {
+      "a": {
+        "address": 1,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 3
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 13,
+          "round_b": 14
+        },
+        {
+          "direction": "same",
+          "round_a": 35,
+          "round_b": 36
+        },
+        {
+          "direction": "opposite",
+          "round_a": 40,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 61,
+          "round_b": 61
+        },
+        {
+          "direction": "opposite",
+          "round_a": 64,
+          "round_b": 65
+        }
+      ],
+      "opposite_direction": 5,
+      "overlap_ratio": 1.0,
+      "same_direction": 1
+    },
+    {
+      "a": {
+        "address": 1,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 13,
+          "round_b": 14
+        },
+        {
+          "direction": "same",
+          "round_a": 35,
+          "round_b": 36
+        },
+        {
+          "direction": "opposite",
+          "round_a": 40,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 61,
+          "round_b": 61
+        },
+        {
+          "direction": "opposite",
+          "round_a": 64,
+          "round_b": 65
+        }
+      ],
+      "opposite_direction": 5,
+      "overlap_ratio": 1.0,
+      "same_direction": 1
+    },
+    {
+      "a": {
+        "address": 1,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "b": {
+        "address": 1,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 13,
+          "round_b": 14
+        },
+        {
+          "direction": "same",
+          "round_a": 35,
+          "round_b": 36
+        },
+        {
+          "direction": "opposite",
+          "round_a": 40,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 61,
+          "round_b": 61
+        },
+        {
+          "direction": "opposite",
+          "round_a": 64,
+          "round_b": 65
+        }
+      ],
+      "opposite_direction": 5,
+      "overlap_ratio": 1.0,
+      "same_direction": 1
+    },
+    {
+      "a": {
+        "address": 1,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "same",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "same",
+          "round_a": 13,
+          "round_b": 13
+        },
+        {
+          "direction": "same",
+          "round_a": 35,
+          "round_b": 35
+        },
+        {
+          "direction": "same",
+          "round_a": 40,
+          "round_b": 40
+        },
+        {
+          "direction": "same",
+          "round_a": 61,
+          "round_b": 60
+        },
+        {
+          "direction": "same",
+          "round_a": 64,
+          "round_b": 64
+        }
+      ],
+      "opposite_direction": 0,
+      "overlap_ratio": 1.0,
+      "same_direction": 6
+    },
+    {
+      "a": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 3
+      },
+      "b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 14,
+          "round_b": 13
+        },
+        {
+          "direction": "same",
+          "round_a": 36,
+          "round_b": 35
+        },
+        {
+          "direction": "opposite",
+          "round_a": 40,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 61,
+          "round_b": 60
+        },
+        {
+          "direction": "opposite",
+          "round_a": 65,
+          "round_b": 64
+        }
+      ],
+      "opposite_direction": 5,
+      "overlap_ratio": 1.0,
+      "same_direction": 1
+    },
+    {
+      "a": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      },
+      "b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 14,
+          "round_b": 13
+        },
+        {
+          "direction": "same",
+          "round_a": 36,
+          "round_b": 35
+        },
+        {
+          "direction": "opposite",
+          "round_a": 40,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 61,
+          "round_b": 60
+        },
+        {
+          "direction": "opposite",
+          "round_a": 65,
+          "round_b": 64
+        }
+      ],
+      "opposite_direction": 5,
+      "overlap_ratio": 1.0,
+      "same_direction": 1
+    },
+    {
+      "a": {
+        "address": 1,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      },
+      "b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 14,
+          "round_b": 13
+        },
+        {
+          "direction": "same",
+          "round_a": 36,
+          "round_b": 35
+        },
+        {
+          "direction": "opposite",
+          "round_a": 40,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 61,
+          "round_b": 60
+        },
+        {
+          "direction": "opposite",
+          "round_a": 65,
+          "round_b": 64
+        }
+      ],
+      "opposite_direction": 5,
+      "overlap_ratio": 1.0,
+      "same_direction": 1
+    },
+    {
+      "a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 3
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 12,
+          "round_b": 14
+        },
+        {
+          "direction": "opposite",
+          "round_a": 35,
+          "round_b": 36
+        },
+        {
+          "direction": "opposite",
+          "round_a": 38,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 60,
+          "round_b": 61
+        },
+        {
+          "direction": "opposite",
+          "round_a": 63,
+          "round_b": 65
+        }
+      ],
+      "opposite_direction": 6,
+      "overlap_ratio": 0.857,
+      "same_direction": 0
+    },
+    {
+      "a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "b": {
+        "address": 0,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 12,
+          "round_b": 14
+        },
+        {
+          "direction": "opposite",
+          "round_a": 35,
+          "round_b": 36
+        },
+        {
+          "direction": "opposite",
+          "round_a": 38,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 60,
+          "round_b": 61
+        },
+        {
+          "direction": "opposite",
+          "round_a": 63,
+          "round_b": 65
+        }
+      ],
+      "opposite_direction": 6,
+      "overlap_ratio": 0.857,
+      "same_direction": 0
+    },
+    {
+      "a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "b": {
+        "address": 1,
+        "endpoint": "172.28.10.21:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "opposite",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "opposite",
+          "round_a": 12,
+          "round_b": 14
+        },
+        {
+          "direction": "opposite",
+          "round_a": 35,
+          "round_b": 36
+        },
+        {
+          "direction": "opposite",
+          "round_a": 38,
+          "round_b": 40
+        },
+        {
+          "direction": "opposite",
+          "round_a": 60,
+          "round_b": 61
+        },
+        {
+          "direction": "opposite",
+          "round_a": 63,
+          "round_b": 65
+        }
+      ],
+      "opposite_direction": 6,
+      "overlap_ratio": 0.857,
+      "same_direction": 0
+    },
+    {
+      "a": {
+        "address": 0,
+        "endpoint": "172.28.10.20:5020 / unit 1",
+        "function": 4
+      },
+      "b": {
+        "address": 2,
+        "endpoint": "172.28.10.23:5020 / unit 1",
+        "function": 4
+      },
+      "claim": "Tentative synchronous response; not a confirmed peer link",
+      "matched_change_episodes": 6,
+      "matches": [
+        {
+          "direction": "same",
+          "round_a": 9,
+          "round_b": 9
+        },
+        {
+          "direction": "same",
+          "round_a": 12,
+          "round_b": 13
+        },
+        {
+          "direction": "opposite",
+          "round_a": 35,
+          "round_b": 35
+        },
+        {
+          "direction": "same",
+          "round_a": 38,
+          "round_b": 40
+        },
+        {
+          "direction": "same",
+          "round_a": 60,
+          "round_b": 60
+        },
+        {
+          "direction": "same",
+          "round_a": 63,
+          "round_b": 64
+        }
+      ],
+      "opposite_direction": 1,
+      "overlap_ratio": 0.857,
+      "same_direction": 5
+    }
+  ],
+  "confirmed_network_links": [],
+  "eligible_channels": 52,
+  "endpoints_examined": 9,
+  "excluded_counter_or_low_evidence_channels": [
+    {
+      "address": 4,
+      "change_frequency": 1.0,
+      "comparably_sampled": 111,
+      "distinct_change_episodes": 0,
+      "endpoint": "172.28.10.23:5020 / unit 1",
+      "function": 4,
+      "reason": "frequent_changing_counter_or_noise_candidate"
+    }
+  ],
+  "kind": "independent_repeated_cochange",
+  "limitations": [
+    "Only own Modbus read replies and prior scanner evidence were used.",
+    "Neither intervention names/times nor private examiner truth were visible to the tool.",
+    "Broad read-only interfaces do not identify exact physical PLC functions.",
+    "Repeated co-change may result from a shared process, restart, or third-party influence.",
+    "Candidates are NOT verified causal effects or direct device communications.",
+    "Frequent-change exclusion is a heuristic and can also omit genuinely useful signals.",
+    "A low or empty candidate set is an informative external-visibility limit."
+  ],
+  "observation_mode": "own_modbus_read_replies_only",
+  "rounds": 112
+}

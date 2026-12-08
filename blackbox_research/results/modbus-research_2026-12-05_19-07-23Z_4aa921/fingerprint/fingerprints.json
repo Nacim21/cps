@@ -1,0 +1,2345 @@
+{
+  "created_utc": "2026-12-05T19:52:07.052106+00:00",
+  "endpoints": [
+    {
+      "classification": {
+        "evidence": [
+          "Device did not provide usable identifying strings"
+        ],
+        "physical_purpose": "unknown",
+        "type": "unknown"
+      },
+      "device_identification": {
+        "exception_code": 1,
+        "status": "exception"
+      },
+      "ip": "172.28.10.10",
+      "port": 15020,
+      "readable_count": 24,
+      "readable_examples": [
+        {
+          "address": 0,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        }
+      ],
+      "register_probes": [
+        {
+          "address": 0,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        }
+      ],
+      "unit": 1
+    },
+    {
+      "classification": {
+        "evidence": [
+          "Device did not provide usable identifying strings"
+        ],
+        "physical_purpose": "unknown",
+        "type": "unknown"
+      },
+      "device_identification": {
+        "exception_code": 1,
+        "status": "exception"
+      },
+      "ip": "172.28.10.11",
+      "port": 15020,
+      "readable_count": 24,
+      "readable_examples": [
+        {
+          "address": 0,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        }
+      ],
+      "register_probes": [
+        {
+          "address": 0,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        }
+      ],
+      "unit": 1
+    },
+    {
+      "classification": {
+        "evidence": [
+          "Device did not provide usable identifying strings"
+        ],
+        "physical_purpose": "unknown",
+        "type": "unknown"
+      },
+      "device_identification": {
+        "exception_code": 1,
+        "status": "exception"
+      },
+      "ip": "172.28.10.12",
+      "port": 15020,
+      "readable_count": 24,
+      "readable_examples": [
+        {
+          "address": 0,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        }
+      ],
+      "register_probes": [
+        {
+          "address": 0,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        }
+      ],
+      "unit": 1
+    },
+    {
+      "classification": {
+        "evidence": [
+          "Device did not provide usable identifying strings"
+        ],
+        "physical_purpose": "unknown",
+        "type": "unknown"
+      },
+      "device_identification": {
+        "exception_code": 1,
+        "status": "exception"
+      },
+      "ip": "172.28.10.13",
+      "port": 15020,
+      "readable_count": 24,
+      "readable_examples": [
+        {
+          "address": 0,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        }
+      ],
+      "register_probes": [
+        {
+          "address": 0,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        }
+      ],
+      "unit": 1
+    },
+    {
+      "classification": {
+        "evidence": [
+          "Device did not provide usable identifying strings"
+        ],
+        "physical_purpose": "unknown",
+        "type": "unknown"
+      },
+      "device_identification": {
+        "exception_code": 1,
+        "status": "exception"
+      },
+      "ip": "172.28.10.14",
+      "port": 15020,
+      "readable_count": 24,
+      "readable_examples": [
+        {
+          "address": 0,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        }
+      ],
+      "register_probes": [
+        {
+          "address": 0,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 1,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 3,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 8,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 16,
+          "function": 4,
+          "status": "success",
+          "value": 0
+        }
+      ],
+      "unit": 1
+    },
+    {
+      "classification": {
+        "evidence": [
+          "Based only on unverified Modbus device-identification strings; no role inference from IP address, port, or lab files"
+        ],
+        "physical_purpose": "unknown",
+        "type": "unknown"
+      },
+      "device_identification": {
+        "conformity_level": 131,
+        "more_follows": false,
+        "objects": {},
+        "status": "success"
+      },
+      "ip": "172.28.10.20",
+      "port": 5020,
+      "readable_count": 4,
+      "readable_examples": [
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 25
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 6525
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 25
+        }
+      ],
+      "register_probes": [
+        {
+          "address": 0,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "function": 2,
+          "status": "success",
+          "value": 0
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 25
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 6525
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 25
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        }
+      ],
+      "unit": 1
+    },
+    {
+      "classification": {
+        "evidence": [
+          "Based only on unverified Modbus device-identification strings; no role inference from IP address, port, or lab files"
+        ],
+        "physical_purpose": "unknown",
+        "type": "unknown"
+      },
+      "device_identification": {
+        "conformity_level": 131,
+        "more_follows": false,
+        "objects": {},
+        "status": "success"
+      },
+      "ip": "172.28.10.21",
+      "port": 5020,
+      "readable_count": 3,
+      "readable_examples": [
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 100
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 100
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 250
+        }
+      ],
+      "register_probes": [
+        {
+          "address": 0,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "function": 3,
+          "status": "success",
+          "value": 100
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 100
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 250
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        }
+      ],
+      "unit": 1
+    },
+    {
+      "classification": {
+        "evidence": [
+          "Based only on unverified Modbus device-identification strings; no role inference from IP address, port, or lab files"
+        ],
+        "physical_purpose": "unknown",
+        "type": "unknown"
+      },
+      "device_identification": {
+        "conformity_level": 131,
+        "more_follows": false,
+        "objects": {},
+        "status": "success"
+      },
+      "ip": "172.28.10.22",
+      "port": 5020,
+      "readable_count": 2,
+      "readable_examples": [
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 2400
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 3200
+        }
+      ],
+      "register_probes": [
+        {
+          "address": 0,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 2400
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 3200
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        }
+      ],
+      "unit": 1
+    },
+    {
+      "classification": {
+        "evidence": [
+          "Based only on unverified Modbus device-identification strings; no role inference from IP address, port, or lab files"
+        ],
+        "physical_purpose": "unknown",
+        "type": "unknown"
+      },
+      "device_identification": {
+        "conformity_level": 131,
+        "more_follows": false,
+        "objects": {},
+        "status": "success"
+      },
+      "ip": "172.28.10.23",
+      "port": 5020,
+      "readable_count": 4,
+      "readable_examples": [
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 501
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 1500
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 25
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 1126
+        }
+      ],
+      "register_probes": [
+        {
+          "address": 0,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 1,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 2,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 1,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 2,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 4,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 3,
+          "status": "exception"
+        },
+        {
+          "address": 0,
+          "function": 4,
+          "status": "success",
+          "value": 501
+        },
+        {
+          "address": 1,
+          "function": 4,
+          "status": "success",
+          "value": 1500
+        },
+        {
+          "address": 2,
+          "function": 4,
+          "status": "success",
+          "value": 25
+        },
+        {
+          "address": 4,
+          "function": 4,
+          "status": "success",
+          "value": 1126
+        },
+        {
+          "address": 8,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        },
+        {
+          "address": 16,
+          "exception_code": 2,
+          "function": 4,
+          "status": "exception"
+        }
+      ],
+      "unit": 1
+    }
+  ],
+  "kind": "independent_modbus_fingerprint",
+  "limitations": [
+    "The tool had only the declared subnet, candidate ports, unit ID, and its own earlier scan results.",
+    "A Modbus endpoint is not necessarily one distinct physical device.",
+    "Read function support and register numbers alone cannot prove PLC versus field-device status.",
+    "Device-identification strings are self-reported and can be absent, incorrect, or spoofed.",
+    "No physical function is inferred from raw register numbers or values.",
+    "Connections between other peers cannot be confirmed from the tool's own client/server traffic.",
+    "Only 6 sparse register addresses were sampled, not the full register map.",
+    "No Modbus writes, passive network taps, source/config files, or examiner answers were used."
+  ],
+  "peer_links": [],
+  "prior_knowledge": {
+    "addresses_tested": [
+      0
+    ],
+    "candidate_ports": [
+      5020,
+      15020
+    ],
+    "functions_tested": [
+      3,
+      4
+    ],
+    "protocol": "Modbus TCP",
+    "subnet": "172.28.10.0/24",
+    "unit": 1
+  },
+  "probed_addresses": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "probed_read_functions": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "schema_version": 1,
+  "summary": {
+    "endpoints_examined": 9,
+    "self_reported_plcs": 0,
+    "unknown_types": 9
+  },
+  "tested_modbus_device_id": true
+}

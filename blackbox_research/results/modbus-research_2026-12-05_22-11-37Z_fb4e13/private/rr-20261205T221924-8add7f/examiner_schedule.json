@@ -1,0 +1,153 @@
+{
+  "caution": "DO NOT mount this private directory into the observer.",
+  "cycles": 3,
+  "events": [
+    {
+      "action": "set",
+      "condition": "reservoir",
+      "cycle": 1,
+      "hold_seconds": 21,
+      "service": "device",
+      "timestamp_utc": "2026-12-05T22:20:08.952611+00:00"
+    },
+    {
+      "action": "restore",
+      "condition": "reservoir",
+      "cycle": 1,
+      "hold_seconds": 22,
+      "service": "device",
+      "timestamp_utc": "2026-12-05T22:20:33.226736+00:00"
+    },
+    {
+      "action": "set",
+      "condition": "temperature",
+      "cycle": 1,
+      "hold_seconds": 18,
+      "service": "temperature-sensor",
+      "timestamp_utc": "2026-12-05T22:20:58.525548+00:00"
+    },
+    {
+      "action": "restore",
+      "condition": "temperature",
+      "cycle": 1,
+      "hold_seconds": 22,
+      "service": "temperature-sensor",
+      "timestamp_utc": "2026-12-05T22:21:19.830176+00:00"
+    },
+    {
+      "action": "set",
+      "condition": "downstream",
+      "cycle": 1,
+      "hold_seconds": 18,
+      "service": "downstream-sensor",
+      "timestamp_utc": "2026-12-05T22:21:45.124635+00:00"
+    },
+    {
+      "action": "restore",
+      "condition": "downstream",
+      "cycle": 1,
+      "hold_seconds": 22,
+      "service": "downstream-sensor",
+      "timestamp_utc": "2026-12-05T22:22:06.426152+00:00"
+    },
+    {
+      "action": "set",
+      "condition": "reservoir",
+      "cycle": 2,
+      "hold_seconds": 20,
+      "service": "device",
+      "timestamp_utc": "2026-12-05T22:22:31.734284+00:00"
+    },
+    {
+      "action": "restore",
+      "condition": "reservoir",
+      "cycle": 2,
+      "hold_seconds": 22,
+      "service": "device",
+      "timestamp_utc": "2026-12-05T22:22:55.035782+00:00"
+    },
+    {
+      "action": "set",
+      "condition": "downstream",
+      "cycle": 2,
+      "hold_seconds": 20,
+      "service": "downstream-sensor",
+      "timestamp_utc": "2026-12-05T22:23:20.374849+00:00"
+    },
+    {
+      "action": "restore",
+      "condition": "downstream",
+      "cycle": 2,
+      "hold_seconds": 18,
+      "service": "downstream-sensor",
+      "timestamp_utc": "2026-12-05T22:23:43.662081+00:00"
+    },
+    {
+      "action": "set",
+      "condition": "temperature",
+      "cycle": 2,
+      "hold_seconds": 17,
+      "service": "temperature-sensor",
+      "timestamp_utc": "2026-12-05T22:24:04.948651+00:00"
+    },
+    {
+      "action": "restore",
+      "condition": "temperature",
+      "cycle": 2,
+      "hold_seconds": 17,
+      "service": "temperature-sensor",
+      "timestamp_utc": "2026-12-05T22:24:25.249724+00:00"
+    },
+    {
+      "action": "set",
+      "condition": "reservoir",
+      "cycle": 3,
+      "hold_seconds": 17,
+      "service": "device",
+      "timestamp_utc": "2026-12-05T22:24:45.523672+00:00"
+    },
+    {
+      "action": "restore",
+      "condition": "reservoir",
+      "cycle": 3,
+      "hold_seconds": 21,
+      "service": "device",
+      "timestamp_utc": "2026-12-05T22:25:05.826072+00:00"
+    },
+    {
+      "action": "set",
+      "condition": "temperature",
+      "cycle": 3,
+      "hold_seconds": 22,
+      "service": "temperature-sensor",
+      "timestamp_utc": "2026-12-05T22:25:30.127491+00:00"
+    },
+    {
+      "action": "restore",
+      "condition": "temperature",
+      "cycle": 3,
+      "hold_seconds": 17,
+      "service": "temperature-sensor",
+      "timestamp_utc": "2026-12-05T22:25:55.425516+00:00"
+    },
+    {
+      "action": "set",
+      "condition": "downstream",
+      "cycle": 3,
+      "hold_seconds": 21,
+      "service": "downstream-sensor",
+      "timestamp_utc": "2026-12-05T22:26:15.721635+00:00"
+    },
+    {
+      "action": "restore",
+      "condition": "downstream",
+      "cycle": 3,
+      "hold_seconds": 21,
+      "service": "downstream-sensor",
+      "timestamp_utc": "2026-12-05T22:26:40.021914+00:00"
+    }
+  ],
+  "kind": "private_repeated_simulation_interventions",
+  "restored_utc": "2026-12-05T22:27:10.794999+00:00",
+  "started_utc": "2026-12-05T22:19:45.682709+00:00"
+}

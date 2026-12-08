@@ -1,0 +1,78 @@
+{
+  "accuracy_on_candidates": 1.0,
+  "accuracy_overall": 1.0,
+  "candidate_predictions": 9,
+  "correct_candidate_predictions": 9,
+  "coverage": 1.0,
+  "date_utc": "2026-12-05T20:01:46.149344+00:00",
+  "details": [
+    {
+      "candidate": "plc_candidate",
+      "correct": true,
+      "expected_category": "plc_candidate",
+      "ip": "172.28.10.10",
+      "port": 15020
+    },
+    {
+      "candidate": "plc_candidate",
+      "correct": true,
+      "expected_category": "plc_candidate",
+      "ip": "172.28.10.11",
+      "port": 15020
+    },
+    {
+      "candidate": "plc_candidate",
+      "correct": true,
+      "expected_category": "plc_candidate",
+      "ip": "172.28.10.12",
+      "port": 15020
+    },
+    {
+      "candidate": "plc_candidate",
+      "correct": true,
+      "expected_category": "plc_candidate",
+      "ip": "172.28.10.13",
+      "port": 15020
+    },
+    {
+      "candidate": "plc_candidate",
+      "correct": true,
+      "expected_category": "plc_candidate",
+      "ip": "172.28.10.14",
+      "port": 15020
+    },
+    {
+      "candidate": "field_endpoint_candidate",
+      "correct": true,
+      "expected_category": "field_endpoint_candidate",
+      "ip": "172.28.10.20",
+      "port": 5020
+    },
+    {
+      "candidate": "field_endpoint_candidate",
+      "correct": true,
+      "expected_category": "field_endpoint_candidate",
+      "ip": "172.28.10.21",
+      "port": 5020
+    },
+    {
+      "candidate": "field_endpoint_candidate",
+      "correct": true,
+      "expected_category": "field_endpoint_candidate",
+      "ip": "172.28.10.22",
+      "port": 5020
+    },
+    {
+      "candidate": "field_endpoint_candidate",
+      "correct": true,
+      "expected_category": "field_endpoint_candidate",
+      "ip": "172.28.10.23",
+      "port": 5020
+    }
+  ],
+  "expected_endpoints": 9,
+  "false_or_missing_endpoints": [],
+  "kind": "private_postscan_candidate_evaluation",
+  "note": "These scores validate candidate groupings for THIS simulated lab, not PLC hardware identity, physical purpose, real peer connections, or generalization to other systems.",
+  "scored_file_sha256": "cc16abcb02d25f92fc74103808096ae0ab58e4982ba6d121042a5978ac1e4a82"
+}

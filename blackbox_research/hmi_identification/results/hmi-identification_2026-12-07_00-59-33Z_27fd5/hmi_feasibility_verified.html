@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLC Identification – Research Results</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f9fb; color: #1e3240; font: 16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+main { max-width: 1050px; padding: 0 24px; margin: 48px auto 72px; }
+.eyebrow { color: #3b7181; font-weight: 750; text-transform: uppercase; letter-spacing: .11em; font-size: 12px; }
+h1 { font-size: clamp(28px,4vw,39px); line-height: 1.18; letter-spacing: -.025em; margin: 8px 0 10px; }
+.subtitle { color: #567080; margin: 0 0 28px; }
+h2 { font-size: 22px; letter-spacing: -.015em; margin: 35px 0 13px; }
+.lead { color: #526b7b; margin: 0 0 14px; }
+.section { margin-bottom: 38px; }
+.table-wrap { background: #fff; border: 1px solid #d5e0e7; border-radius: 10px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 620px; }
+th,td { text-align: left; padding: 13px 16px; border-bottom: 1px solid #e1e8ec; vertical-align: top; }
+tr:last-child > th,tr:last-child > td { border-bottom: none; }
+tbody tr:nth-child(even) { background: #f6f9fb; }
+th { font-weight: 680; }
+.simple th { width: 59%; }
+thead th { background: #eef4f7; font-size: 14px; font-weight: 740; }
+.success { color: #12613c; font-weight: 750; }
+.failure { color: #9d3341; font-weight: 740; }
+.neutral { color: #536976; font-weight: 650; }
+.muted { color: #617888; }
+.small-detail { font-size: 14px; color: #496574; margin: 12px 0 0; }
+code { background: #eaf0f4; border-radius: 4px; padding: 2px 5px; overflow-wrap: anywhere; font-size: .92em; }
+.explanation { background: #fff; border-left: 3px solid #568397; padding: 13px 18px; margin-top: 17px; border-radius: 0 8px 8px 0; }
+.explanation p { margin: 0 0 9px; }
+.explanation p:last-child { margin: 0; }
+.conclusion { border-top: 1px solid #d4e1e7; padding-top: 21px; font-size: 17px; }
+@media(max-width:650px) { main { padding: 0 14px; margin: 28px auto; } th,td { padding: 11px 12px; } }
+@media print { body { background: #fff; } main { margin: 15px auto; } .table-wrap { overflow: visible; } }
+</style>
+</head>
+<body><main>
+<div class="eyebrow">Research results</div>
+<h1>Modbus and HMI Discovery Results</h1>
+<p class="subtitle">What the original tool found, and what the HMI added.</p>
+<section class="section" aria-labelledby="previous-heading">
+<h2 id="previous-heading">1. Previous findings — Modbus only</h2>
+<p class="lead">The first five experiments discovered services and their readable data, but did not identify each PLC's job.</p>
+<div class="table-wrap"><table class="simple"><tbody><tr><th scope="row">Reachable Modbus services</th><td>9</td></tr><tr><th scope="row">Possible PLC controllers</th><td>5</td></tr><tr><th scope="row">Possible field devices</th><td>4</td></tr><tr><th scope="row">Individual PLC functions</th><td>Not identified</td></tr><tr><th scope="row">Direct communication links</th><td>Not confirmed</td></tr></tbody></table></div>
+<p class="small-detail">Possible relationships were observed in the original research, but direct communication links were not proven.</p>
+</section>
+<section class="section" aria-labelledby="hmi-heading">
+<h2 id="hmi-heading">2. New findings — HMI experiment</h2>
+<p class="lead">The HMI supplied equipment names and live measurements that helped interpret some PLC data.</p>
+<div class="table-wrap"><table class="simple"><tbody><tr><th scope="row">HMI web interface</th><td>Found automatically</td></tr><tr><th scope="row">HMI data interface</th><td>Found automatically</td></tr><tr><th scope="row">PLC functions named by HMI</th><td>5</td></tr><tr><th scope="row">PLC IP matches confirmed by examiner</th><td><span class="success">2</span></td></tr><tr><th scope="row">PLC functions not matched reliably</th><td>3</td></tr><tr><th scope="row">Incorrect matches claimed</th><td>0</td></tr></tbody></table></div>
+<div class="explanation"><p>The tool found the HMI at <code>http://172.18.0.2:8080</code> and retrieved its data using <code>/api/state</code>.</p><p>The HMI named these PLC functions: <strong>downstream, inlet, spillway, supervisor, temperature</strong>.</p></div><p class="small-detail">The observer collected 24 sets of readings. The monitored process values did not change enough to separate the remaining PLCs.</p>
+</section>
+<section class="section" aria-labelledby="ip-heading">
+<h2 id="ip-heading">3. PLC identification — examiner check</h2>
+<p class="lead">The tool suggested addresses from HMI and Modbus readings. The examiner checked those suggestions after the test.</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">HMI PLC function</th><th scope="col">Tool's IP match</th>
+<th scope="col">Actual IP (examiner)</th><th scope="col">Outcome</th></tr></thead>
+<tbody><tr><th scope="row">Downstream</th><td><code>172.28.10.14:15020</code></td><td><code>172.28.10.14</code></td><td class="success">Confirmed correct</td></tr><tr><th scope="row">Temperature</th><td><code>172.28.10.12:15020</code></td><td><code>172.28.10.12</code></td><td class="success">Confirmed correct</td></tr><tr><th scope="row">Inlet</th><td><span class="muted">No reliable match</span></td><td><code>172.28.10.11</code></td><td class="neutral">Not resolved</td></tr><tr><th scope="row">Spillway</th><td><span class="muted">No reliable match</span></td><td><code>172.28.10.10</code></td><td class="neutral">Not resolved</td></tr><tr><th scope="row">Supervisor</th><td><span class="muted">No reliable match</span></td><td><code>172.28.10.13</code></td><td class="neutral">Not resolved</td></tr></tbody>
+</table></div><p class="small-detail"><strong>Examples of matching measurements:</strong> Downstream: flow, alarm or warning limits, gate values; Temperature: temperature, alarm or warning limits.</p>
+<p class="small-detail">“Confirmed correct” means the examiner verified the tool's suggested address. “Not resolved” means the tool did not identify a unique address; the examiner's actual IP is shown only for comparison.</p>
+</section>
+<p class="conclusion"><strong>Conclusion:</strong> The HMI added equipment function names that were not available in the original Modbus-only results. The tool proposed 2 address match(es) that the examiner confirmed; 3 PLC function(s) remain unresolved.</p>
+</main></body></html>

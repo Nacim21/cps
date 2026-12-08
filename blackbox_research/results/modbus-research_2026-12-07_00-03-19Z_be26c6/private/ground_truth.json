@@ -1,0 +1,223 @@
+{
+  "compose_config_sha256": "a916dc7b46ef95f9e804bc40c20550118a1008e880b5e60daea8005c508eebae",
+  "created_utc": "2026-12-07T00:03:19.599276+00:00",
+  "edges": [
+    {
+      "config_source": "plc/config/mbconfig.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.10",
+      "target_ip": "172.28.10.13",
+      "target_port": 15020,
+      "write_expected": false
+    },
+    {
+      "config_source": "plc/config/mbconfig.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.10",
+      "target_ip": "172.28.10.20",
+      "target_port": 5020,
+      "write_expected": true
+    },
+    {
+      "config_source": "plc/config/mbconfig-inlet.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.11",
+      "target_ip": "172.28.10.10",
+      "target_port": 15020,
+      "write_expected": false
+    },
+    {
+      "config_source": "plc/config/mbconfig-inlet.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.11",
+      "target_ip": "172.28.10.20",
+      "target_port": 5020,
+      "write_expected": false
+    },
+    {
+      "config_source": "plc/config/mbconfig-inlet.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.11",
+      "target_ip": "172.28.10.21",
+      "target_port": 5020,
+      "write_expected": true
+    },
+    {
+      "config_source": "plc/config/mbconfig-temperature.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.12",
+      "target_ip": "172.28.10.10",
+      "target_port": 15020,
+      "write_expected": false
+    },
+    {
+      "config_source": "plc/config/mbconfig-temperature.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.12",
+      "target_ip": "172.28.10.22",
+      "target_port": 5020,
+      "write_expected": false
+    },
+    {
+      "config_source": "plc/config/mbconfig-supervisor.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.13",
+      "target_ip": "172.28.10.10",
+      "target_port": 15020,
+      "write_expected": false
+    },
+    {
+      "config_source": "plc/config/mbconfig-supervisor.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.13",
+      "target_ip": "172.28.10.11",
+      "target_port": 15020,
+      "write_expected": false
+    },
+    {
+      "config_source": "plc/config/mbconfig-supervisor.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.13",
+      "target_ip": "172.28.10.12",
+      "target_port": 15020,
+      "write_expected": false
+    },
+    {
+      "config_source": "plc/config/mbconfig-downstream.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.14",
+      "target_ip": "172.28.10.10",
+      "target_port": 15020,
+      "write_expected": false
+    },
+    {
+      "config_source": "plc/config/mbconfig-downstream.cfg",
+      "read_expected": true,
+      "source_ip": "172.28.10.14",
+      "target_ip": "172.28.10.23",
+      "target_port": 5020,
+      "write_expected": false
+    }
+  ],
+  "endpoints": [
+    {
+      "ip": "172.28.10.20",
+      "port": 5020,
+      "service": "device"
+    },
+    {
+      "ip": "172.28.10.23",
+      "port": 5020,
+      "service": "downstream-sensor"
+    },
+    {
+      "ip": "172.28.10.21",
+      "port": 5020,
+      "service": "inlet"
+    },
+    {
+      "ip": "172.28.10.10",
+      "port": 15020,
+      "service": "openplc"
+    },
+    {
+      "ip": "172.28.10.14",
+      "port": 15020,
+      "service": "openplc-downstream"
+    },
+    {
+      "ip": "172.28.10.11",
+      "port": 15020,
+      "service": "openplc-inlet"
+    },
+    {
+      "ip": "172.28.10.13",
+      "port": 15020,
+      "service": "openplc-supervisor"
+    },
+    {
+      "ip": "172.28.10.12",
+      "port": 15020,
+      "service": "openplc-temp"
+    },
+    {
+      "ip": "172.28.10.22",
+      "port": 5020,
+      "service": "temperature-sensor"
+    }
+  ],
+  "excluded": {
+    "hmi_ip": "172.28.10.40",
+    "notes": [
+      "HMI is not a Modbus endpoint in this inventory.",
+      "Main edge score includes PLC-originated requests only.",
+      "Field-device-originated and HMI-originated edges are reported but excluded.",
+      "Replies are not separate client-to-server dependencies."
+    ]
+  },
+  "limits": [
+    "Expected communication is configured intent; absence in a short capture is reported as missing evidence.",
+    "Structural-role tags are proxies, not recovered physical meanings or causal proof.",
+    "Accepted writes establish protocol acceptance, not physical actuation.",
+    "The optional held-out observational predictor is scored separately, not by this discovery score."
+  ],
+  "plc_nodes": [
+    {
+      "expected_role": "command_writer",
+      "ip": "172.28.10.10",
+      "physical_role": "spillway",
+      "service": "openplc"
+    },
+    {
+      "expected_role": "command_writer",
+      "ip": "172.28.10.11",
+      "physical_role": "inlet",
+      "service": "openplc-inlet"
+    },
+    {
+      "expected_role": "observer_candidate",
+      "ip": "172.28.10.12",
+      "physical_role": "temperature",
+      "service": "openplc-temp"
+    },
+    {
+      "expected_role": "aggregator_candidate",
+      "ip": "172.28.10.13",
+      "physical_role": "supervisor",
+      "service": "openplc-supervisor"
+    },
+    {
+      "expected_role": "observer_candidate",
+      "ip": "172.28.10.14",
+      "physical_role": "downstream",
+      "service": "openplc-downstream"
+    }
+  ],
+  "profile": "five-plc-dam-lab-v1",
+  "schema_version": 1,
+  "semantic_reference": {
+    "changed_files": [],
+    "note": "Physical names are examiner labels reviewed against the supplied ZIP. Changed ST needs manual review.",
+    "verified": true
+  },
+  "source_sha256": {
+    "plc/config/mbconfig-downstream.cfg": "b7f2bf60598c951c8428fad972811a404a2886825d6041cc26404403e495b5ce",
+    "plc/config/mbconfig-inlet.cfg": "32b8c95f0c17f34d3da1a42be35f853adb8081fd2ac2aa9c60dff020e46d52a7",
+    "plc/config/mbconfig-supervisor.cfg": "f115595f473ce448ee2c7787d6d01323dab88c75ffef1cbaabe1ca956417654f",
+    "plc/config/mbconfig-temperature.cfg": "2089471d82c2c588f9cfb2cd36bafbcf6354f03724709314c6793c7bb0a4228b",
+    "plc/config/mbconfig.cfg": "4a6edf7927bd75d093bf0e9f251637a23c616ddf7e75bc952339df59847246cf",
+    "plc/downstream.st": "3c764a9536500afabc91cd8edf33c041ccac8bdc4a3f4c3bf8cf6d9fb4f5c0e9",
+    "plc/inlet.st": "8b5b2b026de3ec1e18828f483621769f04c7ad3059c64b6fc266cf35c9a4338e",
+    "plc/spillway.st": "eebe982466f89e11f07615f352d4852e54f8c538b5992bc32cfd93df216b7f99",
+    "plc/start_modbus.sh": "d6fc1eb0f3a58fa1a9cdfe24535f9d66c4af3b5576229dc3758c972c339b553d",
+    "plc/supervisor.st": "094c493536feff6312c06dd3f2eb28e940d5149d57af72750ba9f39a2162bf2d",
+    "plc/temperature.st": "d56d6f125777e9c258e4e13c3faff087871516941fcc5b26803c7224bae9c130"
+  },
+  "thresholds": {
+    "edge_precision_min": 0.9,
+    "edge_recall_min": 0.8,
+    "endpoint_precision_min": 1.0,
+    "endpoint_recall_min": 1.0,
+    "structural_role_accuracy_min": 0.8
+  }
+}

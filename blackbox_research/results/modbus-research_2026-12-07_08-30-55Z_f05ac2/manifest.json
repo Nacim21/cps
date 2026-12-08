@@ -1,0 +1,14 @@
+{
+  "capture_access": "None",
+  "physical_names_supplied_to_tool": false,
+  "prior_knowledge": {
+    "candidate_ports": "5020,15020",
+    "protocol": "Modbus TCP",
+    "subnet": "172.28.10.0/24",
+    "unit": 1
+  },
+  "requested_mode": "external_only_modbus_reads",
+  "run_id": "modbus-research_2026-12-07_08-30-55Z_f05ac2",
+  "source_supplied_to_tool": false,
+  "truth_frozen_before_discovery": true
+}
